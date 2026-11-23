@@ -920,24 +920,6 @@
       "sha256": "4e2d71dc16cc9a4aa4ea873d5b394206f024782a82721193fe33c067fbdc3d88"
     },
     {
-      "id": "ref-cw",
-      "file": "ref-cw.json",
-      "name": "REF Contest CW (Coupe du REF)",
-      "revision": 2,
-      "rules_checked": "2026-11",
-      "format": 16,
-      "sha256": "c366d38f9ce4981c726694d244fcfc11d92ab6ffb4f77c8273c51cc87127a90b"
-    },
-    {
-      "id": "ref-ssb",
-      "file": "ref-ssb.json",
-      "name": "REF Contest SSB (Coupe du REF)",
-      "revision": 2,
-      "rules_checked": "2026-11",
-      "format": 16,
-      "sha256": "606e8dc0ee4de9c47082df357ef18a619938b31fac58ab63ef5df3e5ab3ebad9"
-    },
-    {
       "id": "rsgb-160-feb",
       "file": "rsgb-160-feb.json",
       "name": "RSGB 1st 1.8 MHz Contest (Februar, CW + SSB)",

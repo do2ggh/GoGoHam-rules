@@ -402,17 +402,6 @@
       "fingerprint": "14c5f95910cedcfa5e499a83cc6528fa13ec3b3436a4cd0c7952a9b0d65e57d8"
     },
     {
-      "id": "ref",
-      "url": "https://concours.r-e-f.org/contest/a-propos/",
-      "watch": "text",
-      "contests": [
-        "ref-cw",
-        "ref-ssb"
-      ],
-      "checked": "2026-11-07",
-      "fingerprint": "a58a53b2c07001c73369a9f5e727f9b026bab36aa1cf991f8b88adec9181c1ba"
-    },
-    {
       "id": "yodx",
       "url": "https://yodx.ro/rules.php",
       "watch": "text",
