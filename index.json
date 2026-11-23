@@ -239,37 +239,37 @@
       "id": "bbt-summer-1",
       "file": "bbt-summer-1.json",
       "name": "Bayerischer Bergtag – Sommer (Mai), 10 GHz und ab 24 GHz",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "1f12beed1a259afab619607fd2707528b24dc69e15d5704f48875b35a527049c"
+      "sha256": "2b5bb2db0f06902cde64d12d0ddfb9a0a059121bd93a702e5ba1fac4f6192293"
     },
     {
       "id": "bbt-summer-2",
       "file": "bbt-summer-2.json",
       "name": "Bayerischer Bergtag – Sommer (August), 2 m bis 6 cm",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "22d0108ddcc7f7dd10cef8581117c4638b902730872a83260040c44571ddf85e"
+      "sha256": "224f0359b7d7947896ecae0a2c28ec0b91a49831f451545531ae52c7a0c36565"
     },
     {
       "id": "bbt-winter-1",
       "file": "bbt-winter-1.json",
       "name": "Bayerischer Bergtag – Winter, 2 m bis 6 cm",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "a0ef8d6ebead392d4163c4f5a50021f2894e71ce4852e8a311f10780f587d521"
+      "sha256": "298b120b3a21126ff87227d0b78c4ef04fdf5ba539b9d776836440106a19c6ad"
     },
     {
       "id": "bbt-winter-2",
       "file": "bbt-winter-2.json",
       "name": "Bayerischer Bergtag – Winter, 10 GHz und ab 24 GHz",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "9f74e19dbb35a64ec4e86ab5e17b3f6227fdf1a3b06595b7337f168f7ab68b27"
+      "sha256": "476f497d34195bddb215bab3f97eb3e2db6df0b3bea6c7e394a4f0e851d92532"
     },
     {
       "id": "canada-day",

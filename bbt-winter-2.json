@@ -1,11 +1,11 @@
 {
   "format": 10,
-  "revision": 2,
+  "revision": 3,
   "id": "bbt-winter-2",
   "name": "Bayerischer Bergtag – Winter, 10 GHz und ab 24 GHz",
   "rules_url": "https://www.bergtag.de/ausschr.html",
   "rules_checked": "2026-11",
-  "submit": {"email": "logs@bergtag.de", "note": {"de": "Verlangt ist das BBT-Deckblatt mit Logblatt (als Anhang oder per Post) – ausdrücklich kein EDI. Die BBT-Software auf bergtag.de macht es aus der EDI-Datei.", "en": "The BBT cover sheet with log sheet is required (attachment or by post) – explicitly no EDI. The BBT software on bergtag.de makes it from the EDI file."}, "checked": "2026-11"},
+  "submit": {"email": "logs@bergtag.de", "note": {"de": "Verlangt sind je Band ein BBT-Deckblatt und ein Logblatt – ausdrücklich kein EDI. GoGoHam erzeugt beides als Textdatei (Export „BBT-Deckblatt + Log“). Einsendeschluss: siehe Terminliste auf bergtag.de.", "en": "One BBT cover sheet and one log sheet per band are required – explicitly no EDI. GoGoHam creates both as a text file (export “BBT cover sheet + log”). Deadline: see the date list on bergtag.de."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "last_full",
     "month": 2,
@@ -42,6 +42,7 @@
   "multipliers": [],
   "score": "points_sum",
   "log_format": "edi",
+  "cover_sheet": "bbt",
   "band_windows": [
     {
       "weekday": 5,
