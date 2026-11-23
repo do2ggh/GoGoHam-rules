@@ -1,11 +1,12 @@
 {
   "format": 19,
-  "revision": 1,
+  "revision": 2,
   "id": "af-all-mode",
   "name": "Africa All Mode International DX Contest (SARL)",
   "cabrillo_name": "AF-ALL-MODE-DX",
   "rules_url": "https://mysarl.org.za/wp-content/uploads/2026/10/2027-Africa-All-Mode-International-DX-Contest.pdf",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://mysarl.org.za/contests/uploads.php", "deadline": {"days": 5}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 4,

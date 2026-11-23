@@ -1,11 +1,12 @@
 {
   "format": 7,
-  "revision": 1,
+  "revision": 2,
   "id": "hadx",
   "name": "HA DX Contest",
   "cabrillo_name": "HA-DX",
   "rules_url": "https://ha-dx.com/en/contest-rules",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "http://www.ha-dx.com/en/submit-log", "deadline": {"days": 5}, "checked": "2026-11"},
   "schedule": {"weekend": "full", "nth": 3, "month": 1, "start_hour": 12, "hours": 24},
   "bands": ["160", "80", "40", "20", "15", "10"],
   "modes": ["PH", "CW"],

@@ -1,11 +1,12 @@
 {
   "format": 18,
-  "revision": 1,
+  "revision": 2,
   "id": "bartg-rtty",
   "name": "BARTG HF RTTY Contest",
   "cabrillo_name": "BARTG-RTTY",
   "rules_url": "https://bartg.org.uk/bartg-hf-rtty-contest/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://bartg.rsgbcc.org/cgi-bin/hfenter.pl", "deadline": {"days": 7}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 3,

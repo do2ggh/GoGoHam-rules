@@ -1,11 +1,12 @@
 {
   "format": 9,
-  "revision": 1,
+  "revision": 2,
   "id": "darc-cwa",
   "name": "DARC CW-Ausbildungscontest (CWA)",
   "cabrillo_name": "DARC-CWA",
   "rules_url": "https://www.darc.de/der-club/referate/conteste/cwa/darc-cwa-ausschreibung/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://dxhf2.darc.de/~accwlog/upload.cgi?form=referat&lang=de", "deadline": {"days": 7}, "checked": "2026-11"},
   "schedule": {
     "weekend": "weekday",
     "weekday": 1,

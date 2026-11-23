@@ -1,11 +1,12 @@
 {
   "format": 14,
-  "revision": 1,
+  "revision": 2,
   "id": "agcw-qrp",
   "name": "AGCW QRP-Contest",
   "cabrillo_name": "AGCW-QRP",
   "rules_url": "https://www.agcw.de/contest/qrp/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://contest.agcw.de/qrpc/", "deadline": {"month": 3, "day": 31}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 2,

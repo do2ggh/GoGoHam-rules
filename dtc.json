@@ -1,11 +1,12 @@
 {
   "format": 18,
-  "revision": 1,
+  "revision": 2,
   "id": "dtc",
   "name": "Deutscher Telegrafie Contest (DTC)",
   "cabrillo_name": "DTC",
   "rules_url": "https://www.agcw.de/contest/dtc/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://contest.agcw.de/dtc/", "deadline": {"month": 10, "day": 17}, "note": {"de": "Dateiname: DTC<Jahr>-<Rufzeichen>.cbr, z. B. DTC2026-DL9ABC.cbr (ohne /P).", "en": "File name: DTC<year>-<call>.cbr, e.g. DTC2026-DL9ABC.cbr (no /P)."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "date",
     "month": 10,

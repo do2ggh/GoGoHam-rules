@@ -1,11 +1,12 @@
 {
   "format": 7,
-  "revision": 2,
+  "revision": 3,
   "id": "okom-ssb",
   "name": "OK/OM DX SSB",
   "cabrillo_name": "OK-OM-DX",
   "rules_url": "http://okomdx.crk.cz/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "http://okomdx.crk.cz/index.php?page=send-log", "deadline": {"days": 7, "time": "23:59"}, "note": {"de": "Nur wenn der Upload nicht klappt: per E-Mail an okomdx@crk.cz.", "en": "Only if the upload fails: e-mail to okomdx@crk.cz."}, "checked": "2026-11"},
   "schedule": {"weekend": "full", "nth": 2, "month": 4, "start_hour": 12, "hours": 24},
   "bands": ["160", "80", "40", "20", "15", "10"],
   "modes": ["PH"],

@@ -1,11 +1,12 @@
 {
   "format": 22,
-  "revision": 1,
+  "revision": 2,
   "id": "ocdx-cw",
   "name": "Oceania DX Contest – CW",
   "cabrillo_name": "OCEANIA-DX-CW",
   "rules_url": "https://www.oceaniadxcontest.com/rules",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://ocdx.contesting.com/submitlog.php", "note": {"de": "Dateiname: Rufzeichen.log (z. B. zl2wb.log). Gemeinsame Frist für CW und Phone – siehe Ausschreibung.", "en": "File name: yourcall.log (e.g. zl2wb.log). One deadline for CW and Phone – see the rules."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 2,

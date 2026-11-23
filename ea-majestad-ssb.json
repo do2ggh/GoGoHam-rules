@@ -1,11 +1,12 @@
 {
   "format": 7,
-  "revision": 1,
+  "revision": 2,
   "id": "ea-majestad-ssb",
   "name": "S.M. El Rey de España SSB (King of Spain)",
   "cabrillo_name": "EA-MAJESTAD-SSB",
   "rules_url": "https://concursos.ure.es/en/s-m-el-rey-de-espana-ssb/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://concursos.ure.es/logs/", "deadline": {"days": 15}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 4,

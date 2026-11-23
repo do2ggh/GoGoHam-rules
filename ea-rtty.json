@@ -1,11 +1,12 @@
 {
   "format": 20,
-  "revision": 1,
+  "revision": 2,
   "id": "ea-rtty",
   "name": "EA RTTY Contest (URE)",
   "cabrillo_name": "EARTTY",
   "rules_url": "https://concursos.ure.es/en/eartty/bases/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://concursos.ure.es/en/logs/", "deadline": {"days": 15}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 1,

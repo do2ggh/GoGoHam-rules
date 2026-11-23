@@ -1,11 +1,12 @@
 {
   "format": 21,
-  "revision": 1,
+  "revision": 2,
   "id": "7qp",
   "name": "7th Call Area QSO Party (7QP)",
   "cabrillo_name": "7QP",
   "rules_url": "http://7qp.org/new/Page.asp?content=rules",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://7qp.contesting.com/7qpsubmitlog.php", "deadline": {"month": 5, "day": 13}, "note": {"de": "Keine E-Mail-Logs mehr.", "en": "E-mail logs are no longer accepted."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 1,

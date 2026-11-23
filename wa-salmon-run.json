@@ -1,11 +1,12 @@
 {
   "format": 23,
-  "revision": 1,
+  "revision": 2,
   "id": "wa-salmon-run",
   "name": "Washington State Salmon Run",
   "cabrillo_name": "WA-SALMON-RUN",
   "rules_url": "https://salmonrun.wwdxc.org/rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://srlogs.wwdxc.org", "deadline": {"days": 14, "time": "23:59"}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 3,

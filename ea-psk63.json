@@ -1,11 +1,12 @@
 {
   "format": 20,
-  "revision": 1,
+  "revision": 2,
   "id": "ea-psk63",
   "name": "EA PSK63 Contest (URE)",
   "cabrillo_name": "EA-PSK",
   "rules_url": "https://concursos.ure.es/en/eapsk63/bases/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://concursos.ure.es/logs/", "deadline": {"days": 15}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 2,

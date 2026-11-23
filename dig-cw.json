@@ -1,11 +1,12 @@
 {
   "format": 18,
-  "revision": 1,
+  "revision": 2,
   "id": "dig-cw",
   "name": "DIG-QSO-Party Kurzwelle CW",
   "cabrillo_name": "DIG-QSO-PARTY",
   "rules_url": "https://dig-contest.de/rules",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://dig-contest.de/logupload", "deadline": {"days": 14}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 2,

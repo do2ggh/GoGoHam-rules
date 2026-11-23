@@ -1,11 +1,12 @@
 {
   "format": 13,
-  "revision": 1,
+  "revision": 2,
   "id": "cqww-rtty",
   "name": "CQ WW DX RTTY",
   "cabrillo_name": "CQ-WW-RTTY",
   "rules_url": "https://www.cqwwrtty.com/rules.htm",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://cqwwrtty.com/logcheck/", "deadline": {"hours": 48}, "note": {"de": "Der Eingang wird per E-Mail bestätigt.", "en": "You get an e-mail confirming receipt."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "last_full",
     "month": 9,

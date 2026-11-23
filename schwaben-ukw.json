@@ -1,11 +1,12 @@
 {
   "format": 15,
-  "revision": 1,
+  "revision": 2,
   "id": "schwaben-ukw",
   "name": "Schwaben-Contest – UKW (2 m/70 cm)",
   "cabrillo_name": "Schwaben Contest",
   "rules_url": "https://www.schwaben-contest.de/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://www.schwaben-contest.de", "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 1,

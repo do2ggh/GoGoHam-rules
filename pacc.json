@@ -1,11 +1,12 @@
 {
   "format": 16,
-  "revision": 2,
+  "revision": 3,
   "id": "pacc",
   "name": "PACC Contest",
   "cabrillo_name": "PACC",
   "rules_url": "https://veron.nl/vereniging/commissies-en-werkgroepen/traffic-bureau/hf-contesten/pacc-rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://contest.veron.nl/PACC/", "deadline": {"days": 5, "time": "23:59"}, "note": {"de": "Dateiname: Rufzeichen.log oder .cbr. Keine E-Mail-Logs.", "en": "File name: yourcall.log or .cbr. No e-mail logs."}, "checked": "2026-11"},
   "schedule": {"weekend": "full", "nth": 2, "month": 2, "start_hour": 12, "hours": 24},
   "bands": ["160", "80", "40", "20", "15", "10"],
   "modes": ["PH", "CW"],

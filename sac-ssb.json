@@ -1,11 +1,12 @@
 {
   "format": 18,
-  "revision": 1,
+  "revision": 2,
   "id": "sac-ssb",
   "name": "Scandinavian Activity Contest SSB",
   "cabrillo_name": "SAC-SSB",
   "rules_url": "https://www.sactest.net/blog/scandinavian-activity-contest-2026-rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://www.sactest.net/robot/", "deadline": {"days": 5, "time": "23:59"}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 2,

@@ -1,11 +1,12 @@
 {
   "format": 19,
-  "revision": 1,
+  "revision": 2,
   "id": "jarl-ww-rtty",
   "name": "JARL World Wide RTTY Contest",
   "cabrillo_name": "JARL-WW-RTTY",
   "rules_url": "https://jarl.org/English/4_Library/A-4-3_Contests/rtty_rules_en.html",
   "rules_checked": "2026-11",
+  "submit": {"email": "rtty@jarl.org", "upload_url": "https://contest.jarl.org/upload-aa", "deadline": {"days": 10, "time": "23:59"}, "note": {"de": "Upload empfohlen; dort den Contest auswählen.", "en": "Upload recommended; pick the contest there."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 3,

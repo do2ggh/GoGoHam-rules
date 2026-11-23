@@ -1,11 +1,12 @@
 {
   "format": 3,
-  "revision": 1,
+  "revision": 2,
   "id": "arrl-10",
   "name": "ARRL 10 m (SSB/CW)",
   "cabrillo_name": "ARRL-10",
   "rules_url": "https://www.arrl.org/10-meter",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://contest-log-submission.arrl.org/", "deadline": {"days": 7}, "note": {"de": "Auf der Upload-Seite links den Contest auswählen.", "en": "Pick the contest on the left of the upload page."}, "checked": "2026-11"},
   "schedule": {"weekend": "full", "nth": 2, "month": 12, "start_hour": 0, "hours": 48},
   "operating_time": {"single_op_hours": 36, "min_break_minutes": 30},
   "bands": ["10"],

@@ -1,11 +1,12 @@
 {
   "format": 9,
-  "revision": 1,
+  "revision": 2,
   "id": "darc-fd-ssb",
   "name": "IARU Region 1 Fieldday SSB (DARC)",
   "cabrillo_name": "IARU-FD-R1-DARC-SSB",
   "rules_url": "https://www.darc.de/der-club/referate/conteste/iaru-region-1-fieldday/regeln/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://dxhf2.darc.de/~fdssblog/upload.cgi?form=referat&lang=de", "deadline": {"days": 7}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 1,

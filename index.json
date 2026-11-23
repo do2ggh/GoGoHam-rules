@@ -5,100 +5,100 @@
       "id": "7qp",
       "file": "7qp.json",
       "name": "7th Call Area QSO Party (7QP)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 21,
-      "sha256": "e53aca84c88871aa18feb948471c5c40cae9ef730b5c84be12ace648ba85619e"
+      "sha256": "100cc252a861c1e581e430b81cb4c09a0ee52517595796097f317a945a686436"
     },
     {
       "id": "9adx",
       "file": "9adx.json",
       "name": "9A DX Contest (Croatian DX)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 11,
-      "sha256": "1a4c0e2a9b9ec65dfa5093bd0fa67e90509b0395f923902505293099c6a9fb43"
+      "sha256": "871c6b5115c615f259589fbcfce08d2d87fc3375e7d885cdecc2827ab6da098f"
     },
     {
       "id": "aa-cw",
       "file": "aa-cw.json",
       "name": "All Asian DX CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 6,
-      "sha256": "652cf5685bcb2fab8b367dc70c5da31e7b3eb466809c93282684d510c79b992b"
+      "sha256": "b5c0be2bf5336f9bdae350479f1229094ebda32f243ddf6bed3c5202cf84e3b9"
     },
     {
       "id": "aa-ssb",
       "file": "aa-ssb.json",
       "name": "All Asian DX SSB",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 6,
-      "sha256": "82221518ee45d8cc7a4f14cd6df0853bb0101ce45e65f471529bdb99328c0392"
+      "sha256": "ea0620664674b0aa900a21b58c988b24f5ed6fe7de7aa41022b3eb1c129066c2"
     },
     {
       "id": "af-all-mode",
       "file": "af-all-mode.json",
       "name": "Africa All Mode International DX Contest (SARL)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "b841102d8408c714aa42813277649a53b3384972eae57a8c1ef978d787c2ad6e"
+      "sha256": "56bba4ab07b447a9d069321dbb714e05dbf000b05448c1879233eeb546543bbc"
     },
     {
       "id": "agcw-hny",
       "file": "agcw-hny.json",
       "name": "AGCW Happy New Year Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 11,
-      "sha256": "fd571f0d4124e20507185b7253fc1a7af12b63ddf762ad2c4ed900f0459e9f04"
+      "sha256": "d3fd7129139bd18ee25d279cb9ca3427a612f2c1e6cf3fdcbd34afdaafc0d0a1"
     },
     {
       "id": "agcw-htp-40",
       "file": "agcw-htp-40.json",
       "name": "AGCW Handtastenparty 40 m (September)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 24,
-      "sha256": "6aab5509fc87ae82efe7227529363136ab3e72a86f7d8f1a4fc2314c6ca3633d"
+      "sha256": "ef1a9bd75a02da066efb6c1e75a23dace37e99dfbd2c257fd6da05b986d41ac5"
     },
     {
       "id": "agcw-htp-80",
       "file": "agcw-htp-80.json",
       "name": "AGCW Handtastenparty 80 m (Februar)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 24,
-      "sha256": "a4162091f58c42543135a8dddd50e56ac7c67973cf9502f25aad992734ece72b"
+      "sha256": "69a3168357b15cf1c29c854467fc9db7cd36e1bcdbb527a25e2c233520c91f1a"
     },
     {
       "id": "agcw-qrp-party",
       "file": "agcw-qrp-party.json",
       "name": "AGCW QRP/QRP-Party",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 14,
-      "sha256": "80f5df3d942108fd35012852fca37061f749d11d7b3dc51c125856a4bdc1c654"
+      "sha256": "5fde0f5976c4fc180ea737593c5c45f81a1571a83481e9bb1054c3b849031ea2"
     },
     {
       "id": "agcw-qrp",
       "file": "agcw-qrp.json",
       "name": "AGCW QRP-Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 14,
-      "sha256": "89279ca8998df30a605d8bc33144c453a1ca54351c267809c07b3fa8c91d4730"
+      "sha256": "d7720f9feaab7cc378d3553bafa613d19440e71bae82817ffe8419e223e89a7e"
     },
     {
       "id": "agcw-sta",
       "file": "agcw-sta.json",
       "name": "AGCW Schlackertasten-Abend (STA)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 24,
-      "sha256": "5b0a8cd950675dfb96f821ab0dcce4512a266389adee7af9b691f5a5a6aea827"
+      "sha256": "061f13e50be37ec6b5443d336ef4e622ad276bab9848b6752db8656e0d028cf5"
     },
     {
       "id": "alpe-adria-uhf",
@@ -113,298 +113,298 @@
       "id": "alpe-adria-vhf",
       "file": "alpe-adria-vhf.json",
       "name": "Alpe Adria VHF Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "f787a3ee75676e828f431640e6ce7060de6d7f1c2b6493f4c62850f8279a999f"
+      "sha256": "6452d13ee768f5c106178f5a149188f93e31cf94a762a93940f8fabee9043e10"
     },
     {
       "id": "aoec-160",
       "file": "aoec-160.json",
       "name": "All Austrian 160m Contest (AOEC)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "525a4d107f764c228c26773dc267824605da5092d24b58eab70310c70c838f18"
+      "sha256": "9557ccce293568565958384f1358a51aa42292ef56a5545df49b75729ccbc32a"
     },
     {
       "id": "arrl-10",
       "file": "arrl-10.json",
       "name": "ARRL 10 m (SSB/CW)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 3,
-      "sha256": "bbf1d4506707df437113f5fac3c5cc92945ec2e050891015054e5293639c5e0d"
+      "sha256": "c136728cd7e8a6a88344c472ad01dd9fac50cbf5c5155505b5147230a05242e6"
     },
     {
       "id": "arrl-160",
       "file": "arrl-160.json",
       "name": "ARRL 160 m",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 17,
-      "sha256": "84f2ed1bc447a60cb7dfdaf8a5aeef1a4ca94a09691482a53f1ed8d32f8a3410"
+      "sha256": "cc269e47908a0d2a687f0cf4d45e0c744d29a2ae89c99a0939af24131d21ae70"
     },
     {
       "id": "arrl-digi",
       "file": "arrl-digi.json",
       "name": "ARRL International Digital Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "e749544509e76f958c8da6229e73261aeae8b0787bea162182dbed2bd7c8ced3"
+      "sha256": "ab8a13207e7632f1aa48b48f67e45b2c3c55e8d851048b9bcc56f80e53010fc3"
     },
     {
       "id": "arrl-dx-cw",
       "file": "arrl-dx-cw.json",
       "name": "ARRL International DX CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 12,
-      "sha256": "b650014a49285cf685097f7776b957113e9d86121533bde9eeb20ef4222005b5"
+      "sha256": "62d0ca35f745230bb06fd0de9d8547372ff5b87b711cca56fb328eef8092d580"
     },
     {
       "id": "arrl-dx-ssb",
       "file": "arrl-dx-ssb.json",
       "name": "ARRL International DX SSB",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 12,
-      "sha256": "cefe87d80d347b6fc1e78f68e5f8513bcd408c85bd2a78c7449455e7776988ba"
+      "sha256": "3d111edec9f4e2733e814b88f538ce2f28c2d9409d4e534a41838cf76e34e226"
     },
     {
       "id": "arrl-rtty",
       "file": "arrl-rtty.json",
       "name": "ARRL RTTY Roundup",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 13,
-      "sha256": "d74f9304e26ed1256227618cb93849ac2d05ed983f3e5d88f1b60a3229fe3165"
+      "sha256": "c12b8adacf60a8c4623f5bd5155cee2da18806e602366c8e9b96d5a4d255057f"
     },
     {
       "id": "arrl-ss-cw",
       "file": "arrl-ss-cw.json",
       "name": "ARRL November Sweepstakes CW",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "784276694ba4f8b18a0dd6a25fe45410a156ad9108a60e7b72096ec0161c19cc"
+      "sha256": "5dd464e14707c5ec4f0dda8be363495a3e49ca74e46fc200e242be7ba320a11e"
     },
     {
       "id": "arrl-ss-ssb",
       "file": "arrl-ss-ssb.json",
       "name": "ARRL November Sweepstakes SSB",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "5c59c3982a15b81c8a02029cb90e167bf537916142ae708bb6857911afd2a37a"
+      "sha256": "ac6392353b3d1ee9d95ac34f18f22c890eb52de9d3fa766107ef847d970d8cde"
     },
     {
       "id": "arrl-vhf-jun",
       "file": "arrl-vhf-jun.json",
       "name": "ARRL June VHF",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "878aa06ee4d53d55c0d4831a59348b16b69d1c30059a1f319fa73790b4174ec6"
+      "sha256": "bc1e910e285a6cd9e0f23bd222be8fd1294b684e13c68d799da21c12fda9f22f"
     },
     {
       "id": "arrl-vhf-sep",
       "file": "arrl-vhf-sep.json",
       "name": "ARRL September VHF",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "54ec20f6c34f9d61d1b4ce27e7395a3128722fc7e0ea804e9a9dda1ac283ae26"
+      "sha256": "2ed8cc01e15cd00dc387cac534abc4f1da89689763f2cc298ddc09d69253a8f6"
     },
     {
       "id": "baltic",
       "file": "baltic.json",
       "name": "Baltic Contest (LY, 80 m)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "6bf8fa8051ea12be04f0d69818d609d92ca72a499a8aa38b01ce6d827f5f4b6e"
+      "sha256": "f6b98e35e27a485abe6ce04a1db794a58932ce5c629210cecdb1553ab7acdfdc"
     },
     {
       "id": "bartg-rtty",
       "file": "bartg-rtty.json",
       "name": "BARTG HF RTTY Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "b9efe8ae0904476744e2a666cf9cd26f5b181e87d2860b89a4c165daeaf66a03"
+      "sha256": "3c2ccf07a1bb464b0914948db113b1d2101892a0754e0e91eb9dbb70ae575e88"
     },
     {
       "id": "bbt-summer-1",
       "file": "bbt-summer-1.json",
       "name": "Bayerischer Bergtag – Sommer (Mai), 10 GHz und ab 24 GHz",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "48b832d08cdbb6995f769f5d4cfa4dc8124abd88a1ce1e9d85958b5b77de0459"
+      "sha256": "1f12beed1a259afab619607fd2707528b24dc69e15d5704f48875b35a527049c"
     },
     {
       "id": "bbt-summer-2",
       "file": "bbt-summer-2.json",
       "name": "Bayerischer Bergtag – Sommer (August), 2 m bis 6 cm",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "475922f42fbb68d40d7ec840b003960f08cfe86ce7f1bc2b0b668c644cc548f5"
+      "sha256": "22d0108ddcc7f7dd10cef8581117c4638b902730872a83260040c44571ddf85e"
     },
     {
       "id": "bbt-winter-1",
       "file": "bbt-winter-1.json",
       "name": "Bayerischer Bergtag – Winter, 2 m bis 6 cm",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "3d055c31991726f4f47ec81bdedcfcff1af671e69c91c660eabc4062cffed2c3"
+      "sha256": "a0ef8d6ebead392d4163c4f5a50021f2894e71ce4852e8a311f10780f587d521"
     },
     {
       "id": "bbt-winter-2",
       "file": "bbt-winter-2.json",
       "name": "Bayerischer Bergtag – Winter, 10 GHz und ab 24 GHz",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "857dcee0a5ac7b94bd9d7c890ec3b127dcff491f504cb4232c385c6f6da77c2a"
+      "sha256": "9f74e19dbb35a64ec4e86ab5e17b3f6227fdf1a3b06595b7337f168f7ab68b27"
     },
     {
       "id": "canada-day",
       "file": "canada-day.json",
       "name": "RAC Canada Day Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "01175f8c71239883fe6221135fc50f47be6a8f4431a6b79c9460e0ad01c907a6"
+      "sha256": "23e13019dc789a32d625d96bf3fc25b57e69f10946c7b24278be3868332af4e4"
     },
     {
       "id": "cq160-cw",
       "file": "cq160-cw.json",
       "name": "CQ WW 160 m CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 2,
-      "sha256": "0b531d9631807770a6a6c591cdaf95b538d67f0e4742d14a23018d88a9b653e5"
+      "sha256": "8a539ad1c658ecc07a62423690cfb89279daa1a475b1b2775127ad7a72909706"
     },
     {
       "id": "cq160-ssb",
       "file": "cq160-ssb.json",
       "name": "CQ WW 160 m SSB",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 2,
-      "sha256": "84a64fc0062833a959328e3a8b87175da3fc91fbc88af4b322070e6e5fee2813"
+      "sha256": "e89a80a4cca74ec3389b9d389a30053ce1b4bd2896c0919d10a0d932c1e3c852"
     },
     {
       "id": "cqww-cw",
       "file": "cqww-cw.json",
       "name": "CQ WW DX CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 12,
-      "sha256": "b1fedfb8e969fda4e519fc8d82e7365dbec089bc0c633eaf40cd152d5f2cc011"
+      "sha256": "b639e221ae1e65bec072a9c23955aa9774b4916db72f286e7b5191353511b87a"
     },
     {
       "id": "cqww-rtty",
       "file": "cqww-rtty.json",
       "name": "CQ WW DX RTTY",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 13,
-      "sha256": "55d37fd1a38143e2a79959390114a8bc43f3482a34b98b63de9b78b6e33e99b6"
+      "sha256": "765838ccf13f5dbd7f1f80e29031dcc79a196ed9d5fb00eb4b7b0282becda37a"
     },
     {
       "id": "cqww-ssb",
       "file": "cqww-ssb.json",
       "name": "CQ WW DX SSB",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 12,
-      "sha256": "e504ef3d20166b3f7e4d92c3d6390d7999eff5d96f191cd71f447ac1769a9ef8"
+      "sha256": "1745b387a239aba5a936295b0f50308e3cf056078d57e3dae7b955021ef0c27f"
     },
     {
       "id": "cqww-vhf-digi",
       "file": "cqww-vhf-digi.json",
       "name": "CQ WW VHF Digital",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "ddb1feeb5db2090410169f4f9b0b51e5eeeea5ecfc7acb07edba15c40b64c95a"
+      "sha256": "56b005fbd9d7cbaa632868a1eed70e0ce73892e5c5487224661ea96608d6373b"
     },
     {
       "id": "cqww-vhf",
       "file": "cqww-vhf.json",
       "name": "CQ WW VHF (SSB/CW/FM)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "7bc3e98e7f534223ba817f2603ffe9562d89fdc59a9bb44f52eac1beb1af4fb1"
+      "sha256": "58e4069f3e3e8e9d7efb69e37983bbccd4b8f92202043674c5480441dccfc8d8"
     },
     {
       "id": "darc-10m",
       "file": "darc-10m.json",
       "name": "DARC 10 m",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 4,
-      "sha256": "a4c95d7f838c844028636218b0f7543e3149736c77d7594db781fef1a0a3621d"
+      "sha256": "5862464fecb73d55f16b815a02d78210c8294aea5f80f73db4ca61d8a6c8685e"
     },
     {
       "id": "darc-ac",
       "file": "darc-ac.json",
       "name": "DARC Ausbildungscontest (AC)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 9,
-      "sha256": "56a2803d501dade29c99a869c30f62e772b5c754af684bb4ce69367bfe9e3f6d"
+      "sha256": "c9b73fc13bd8a3dff29d1e2fbf9fcb95a83497e81886aa9de4b818a2f9b1816e"
     },
     {
       "id": "darc-cwa",
       "file": "darc-cwa.json",
       "name": "DARC CW-Ausbildungscontest (CWA)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 9,
-      "sha256": "926dfec1d218d1d5af7f1d2decf579485690113e0df166516f1bb6f61638cc10"
+      "sha256": "ea2be300977608fb967a998693ff9b469971bf30b9619d0ce98b774b6e064d86"
     },
     {
       "id": "darc-easter",
       "file": "darc-easter.json",
       "name": "DARC Ostercontest (Easter)",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 4,
-      "sha256": "e5b7e792a0a169fa3c1861e926bcd33789a76f460ce0a007e10d89e6be01cd3e"
+      "sha256": "fc8797f569784fefc6dcaf924420f0793312cd51af54160503b6ead2fbb2ecbc"
     },
     {
       "id": "darc-fd-cw",
       "file": "darc-fd-cw.json",
       "name": "IARU Region 1 Fieldday CW (DARC)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 9,
-      "sha256": "9b0319cd6ed5cde9a05a4a9c63d89c5a02b399443a9a406c75e5d3de59ae6040"
+      "sha256": "5cd52d51ef5e8adbacf4e989a29207239c661fff0e1920e7661280d4d4a3efbc"
     },
     {
       "id": "darc-fd-ssb",
       "file": "darc-fd-ssb.json",
       "name": "IARU Region 1 Fieldday SSB (DARC)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 9,
-      "sha256": "0b3bea775eec504816b68ba4c9dd744a8939df9d638c87dd48003931708b5694"
+      "sha256": "8b912daf24cc10556904e5bd90bcb5b6aaf60ce35a9e640a1b4e6d0e8324c15d"
     },
     {
       "id": "darc-ft4",
       "file": "darc-ft4.json",
       "name": "DARC FT4 Contest",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 9,
-      "sha256": "e17d0198cdf7d10cb2bce96efe1258036947a6322510e78a63fa807c29e21be5"
+      "sha256": "22a492a61adc50fc1fc4d9b7fbdfda8acb87c471ae6f4840a68877f871e1a063"
     },
     {
       "id": "darc-microwave",
@@ -419,208 +419,208 @@
       "id": "darc-ukw-fd-summer",
       "file": "darc-ukw-fd-summer.json",
       "name": "DARC UKW-Sommer-Fieldday",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "94b387d9a2afcc343f27c0a68ca868da2299ba992c8a145aa7b62dd22da0e183"
+      "sha256": "e1b68a5790c5cd8f8be6665967ac92ec45739f95185077b34b1f209323d57a5f"
     },
     {
       "id": "darc-ukw-fd-winter",
       "file": "darc-ukw-fd-winter.json",
       "name": "DARC UKW-Winter-Fieldday",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "5e9f1ff3c86bf8dc832fadac1d7e7d5f73bb13f05b368de8630a69168e579162"
+      "sha256": "f6c6e73bfbd688298e2e6dacd936877f86497929555be9de21e097eb04f1e01b"
     },
     {
       "id": "darc-ukw-spring",
       "file": "darc-ukw-spring.json",
       "name": "DARC UKW-Frühlingswettbewerb",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "79d40534ea6c6a4efe3bd5aa3e491427edf1bfb5bfee77056e2aa4cd301c207b"
+      "sha256": "c1f134ac639879e32fdfea7e56340084bd3f97a0f48782209f0040e7acdb8913"
     },
     {
       "id": "darc-vhf",
       "file": "darc-vhf.json",
       "name": "DARC VHF-/UHF-/SHF-Wettbewerb (März, Mai, Juli)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 10,
-      "sha256": "ccc9aa1d751df7953f61498b1e48e9ce3fd84b0997a5323448dac5792ee70f19"
+      "sha256": "537d234b40735779e05cf4f29fd7fea8a778878533b8919f4c55db49d6e354d9"
     },
     {
       "id": "darc-xmas",
       "file": "darc-xmas.json",
       "name": "DARC Weihnachtswettbewerb (XMAS)",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 4,
-      "sha256": "baa0b7802bd3d7ee3f01e4fff6aadfeba16455000e2ab57d38f7625592713d1e"
+      "sha256": "6b541e7b040687b99b8acd274b4de8490747e064fec7439e963a05010aa72682"
     },
     {
       "id": "dig-cw",
       "file": "dig-cw.json",
       "name": "DIG-QSO-Party Kurzwelle CW",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "ae467a1ca2809163fdc898cbc0902edacba3e17ecb3aec741e3cac0f0dcf43c4"
+      "sha256": "73555f1482cf19eba81fc41399e50fe9c5776ae5f4ccdc4be416186f778c0107"
     },
     {
       "id": "dig-ssb",
       "file": "dig-ssb.json",
       "name": "DIG-QSO-Party Kurzwelle SSB",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "1fc6bbff3a020a4a779836597ea38f40157f0be9023637a23ddf65604d413a87"
+      "sha256": "5bfe47609d5a823935a940b3683aa840b548fd81d92224e3acec8856b1bdf673"
     },
     {
       "id": "dtc",
       "file": "dtc.json",
       "name": "Deutscher Telegrafie Contest (DTC)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "0f88383ff9315de95bca8ae150ad8ed70d530c6c916f82caab4fb480d03c05d0"
+      "sha256": "1de6e73846d336bf07fb1a34774265783eb90ad105e870a73bf6b2437023eec9"
     },
     {
       "id": "ea-majestad-cw",
       "file": "ea-majestad-cw.json",
       "name": "S.M. El Rey de España CW (King of Spain)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "66ebf53a2e9e60e4136d7c953d161fade3f3fafed4856b648bdd303d78df10ed"
+      "sha256": "516b370682c2c5c1369ebcbd896209cd8dce097e2f0d7d1b5ab7f24aa2ca1c6d"
     },
     {
       "id": "ea-majestad-ssb",
       "file": "ea-majestad-ssb.json",
       "name": "S.M. El Rey de España SSB (King of Spain)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "23867c6e0cbf8bc54db4343498737f2691fbb4438e5ee43a3ba052278999ae61"
+      "sha256": "5a55a160b733238ace098180a14c45d3c5c76bc2fb4aba4229eaa8415e8d3567"
     },
     {
       "id": "ea-psk63",
       "file": "ea-psk63.json",
       "name": "EA PSK63 Contest (URE)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 20,
-      "sha256": "c58e8d90ccde73a84deeb79a27ae59a43b05b36807da0e49d66fab219f8cff32"
+      "sha256": "2c7fd31c09f620ed21127b2e939a4cebff29f5cebf18b21c23bd752337dae0e7"
     },
     {
       "id": "ea-rtty",
       "file": "ea-rtty.json",
       "name": "EA RTTY Contest (URE)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 20,
-      "sha256": "93d7afca8396d6d0314893d2b78b60a0b092ed38c62a8a5c436ec2e4a36dfe2c"
+      "sha256": "6032e5d07815ba51e32ee27b9f3b3eada8daabaf06fe8caf45d0ca2319c07ef1"
     },
     {
       "id": "euhfc",
       "file": "euhfc.json",
       "name": "EU HF Championship",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 3,
-      "sha256": "e566843b48ceef616a40f145c056e4881ed32808bbdb2464331e4822a0664cc5"
+      "sha256": "ebe77edb8d7dd4a6be2767f78a26692eea9b9b10e07ba0f6d11b245f07051751"
     },
     {
       "id": "franken-a",
       "file": "franken-a.json",
       "name": "Frankencontest – Klasse A: 80/40 m CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 16,
-      "sha256": "c86b998fe01c484f75aef80bd9b2e1ff92500e56517021993943ca9e0daa47b5"
+      "sha256": "a86f9099be4b4e5d29c69d2224d7d115fb9163c6f9593e4db3a7f650ee43c6d6"
     },
     {
       "id": "franken-b",
       "file": "franken-b.json",
       "name": "Frankencontest – Klasse B: 80/40 m SSB",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 16,
-      "sha256": "16eeadd81ad1033e5ba7e6a4533dd8695ef99ac568c6c5629cb0107dee8754cb"
+      "sha256": "7c58a13fa8d6e7e1c601f3deb0ba4f8dcbb770a04f1ee09191b58bb1808b928a"
     },
     {
       "id": "franken-c",
       "file": "franken-c.json",
       "name": "Frankencontest – Klasse C: 80 m CW, 100 Watt",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 16,
-      "sha256": "cde0c5658e98034593185d4615dbe961f4bed33722c5cbd56b0a4e99f5f99ba6"
+      "sha256": "146a7313233bf53a6a6e15a0961bad3d1ff4484f58ca6001bb044ecf40fbbbf5"
     },
     {
       "id": "franken-d",
       "file": "franken-d.json",
       "name": "Frankencontest – Klasse D: 80 m SSB, 100 Watt",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 16,
-      "sha256": "5b534b2695a8c22b43fb3d582a06a0cce669a467caeb961a958a8d239d409c4f"
+      "sha256": "3fe54d8adfbb4a8136c4a309578784cfe9f286af87bfae904a5da3f4006b9ced"
     },
     {
       "id": "franken-e",
       "file": "franken-e.json",
       "name": "Frankencontest – Klasse E: 10 m CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 16,
-      "sha256": "623430815171e253190711148727badcb28a035325312c6942dd437817f80dc8"
+      "sha256": "61107fa9e3b7c37023a4f186d74c9c0790641a2b9b264e4192035325b8d37127"
     },
     {
       "id": "franken-f",
       "file": "franken-f.json",
       "name": "Frankencontest – Klasse F: 10 m SSB",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 16,
-      "sha256": "e06bb96d328d30e14257518500add4d0a00e85d5e0a7fa57fec96055b7c70221"
+      "sha256": "b16a45544fbd4a99d9b4771461ec3cda8ba999e1b29efa3bbb2b7206fad08862"
     },
     {
       "id": "franken-k",
       "file": "franken-k.json",
       "name": "Frankencontest – Klasse K: 2 m",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 16,
-      "sha256": "85441f0a039eaefb9570756874abf33872725a6b0da99b39769c69b6c39ae799"
+      "sha256": "994bdc2379bb50bfbd8aece659dd889534a95d14dbf6d05fee23d34cb0d65458"
     },
     {
       "id": "franken-l",
       "file": "franken-l.json",
       "name": "Frankencontest – Klasse L: 70 cm",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 16,
-      "sha256": "b11d721500a99da869f9fce1674f64fcf46da484198e2a0e13e7afded665cbf5"
+      "sha256": "69893eff4edfb820913fe7ca7c627a5a0edd5bcb812b56f18a8ea5907022f356"
     },
     {
       "id": "hadx",
       "file": "hadx.json",
       "name": "HA DX Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "4385ecd19c1c7a23a55606eddac2554fb094bcd68547d5ae203d93b54b5945f6"
+      "sha256": "7a52a13cd57470f52d75ae37825c63db8df3170744af6cd55c2010df74226623"
     },
     {
       "id": "hsc",
       "file": "hsc.json",
       "name": "HSC CW Contest (High Speed Club)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 15,
-      "sha256": "50a7edfdfee0249a43cd3028732a00d89ac17e2cf73d8c4c6296b5d91d2f6249"
+      "sha256": "ba9026a8dcc854ead0297896e992245efc597483a675dae85c176f3135276adf"
     },
     {
       "id": "iaru-50",
@@ -644,10 +644,10 @@
       "id": "iaru-hf",
       "file": "iaru-hf.json",
       "name": "IARU HF World Championship",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 12,
-      "sha256": "e20df7cdfb84491339f7748bc385887c8c116bd9b0b903ae7572e9781261c35b"
+      "sha256": "473edbeaa01ef5c4dabe98f2a9ef6f85f76e764db1e194f21022c3e53b698f29"
     },
     {
       "id": "iaru-uhf",
@@ -671,64 +671,64 @@
       "id": "inqp",
       "file": "inqp.json",
       "name": "Indiana QSO Party (INQP)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "466684e3436f9478e09e7c7522bd6e58906b88ca1ba4a30d28440379e0f967a7"
+      "sha256": "6c33dab050632ccaeea0906ea09ec32b1e96ff7522ebc8567e67945cbfe4942b"
     },
     {
       "id": "iota",
       "file": "iota.json",
       "name": "RSGB IOTA Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 6,
-      "sha256": "d2f36e28feb52b0529569c03acf249326294efc90ec67024b935ffb3eb494ab6"
+      "sha256": "d533eaac9e304e11d0855edb53b0c898b2d1efa6fd8949962cf951711bf97c9e"
     },
     {
       "id": "jarl-ww-rtty",
       "file": "jarl-ww-rtty.json",
       "name": "JARL World Wide RTTY Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "6728fb60ae3cf33a83a72c5b2b8f00fc8a99e0968024e8b65d61689dc7e69301"
+      "sha256": "573e9ff9907af1de4b8d982c94393eaf3b241cffc6842f01ad5826feef740065"
     },
     {
       "id": "jidx-cw",
       "file": "jidx-cw.json",
       "name": "JIDX CW",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "ff6d1a8cf2abff45cd9fbf7dce0f67acaafb5b57a2dc1db39f7d502dea273425"
+      "sha256": "4c6c03ec05905c4faffea3355e8a442be888af692f3be04d0d1d79a0e1a87b35"
     },
     {
       "id": "jidx-ph",
       "file": "jidx-ph.json",
       "name": "JIDX SSB",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "a2a4fb3ee250debe1274a4ae3eba277feb0d29f145aad63aa09908caad0cfb83"
+      "sha256": "c1ec43b34ef944ec53ff4a2fe05f5f481d77ab039783fcb90a8857dc6bdd1b17"
     },
     {
       "id": "lzdx",
       "file": "lzdx.json",
       "name": "LZ DX Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 11,
-      "sha256": "e86953a7b252306f303d07a0402c2981b46b1f3d178127efd60ad42bb0e5acf9"
+      "sha256": "ec293c07be48b7725060c4a890988985d634dda0f04c4124bf5f5b307fc2b511"
     },
     {
       "id": "makrothen",
       "file": "makrothen.json",
       "name": "Makrothen RTTY Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "8eea631af7d61ab62ffc6e25e260dfcf53208d160198498ac68fd10cc7c133dd"
+      "sha256": "c88d4453d561e99f707af442411726b4183880bd31be9c3798c07f397cb4a1a8"
     },
     {
       "id": "marconi-vhf",
@@ -743,127 +743,127 @@
       "id": "miqp",
       "file": "miqp.json",
       "name": "Michigan QSO Party (MiQP)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "315fee2774bca7fab21346cba3c4e6ac16e6db0d309cf353dbb1fd3e829c1646"
+      "sha256": "122b5677abeba7956cf27c519fccbfcb9fcc91cea62cab0cbd697b40d1ead1b6"
     },
     {
       "id": "naqp-cw",
       "file": "naqp-cw.json",
       "name": "North American QSO Party CW",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "1e262bbb63b8d14924dbe97f8e5e95f1f634080a3c05cd7fe0ad8908bcb06587"
+      "sha256": "89db3a25cebeeefb11f61d7312308c70fa39913d2f59637a8d3aa343d847a2e4"
     },
     {
       "id": "naqp-rtty",
       "file": "naqp-rtty.json",
       "name": "North American QSO Party RTTY",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "e63cbbe09e7cd8bc2287758042e802514f85e982309938cddad09393d4f55684"
+      "sha256": "5266f7c4c378701bc7f981ffa5b3765c7a074f7fcc5e5f6bbb2055605643ca74"
     },
     {
       "id": "naqp-ssb",
       "file": "naqp-ssb.json",
       "name": "North American QSO Party SSB",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "3642ae5176002cdafc8ff2836d6f57f50c1bd928e6b99757dea7dbaf6e2c3a11"
+      "sha256": "88a0002ce0b51e80fdab92d224b5083b8fe5e9e2bc92149638e5e97770da2a4a"
     },
     {
       "id": "ncqp",
       "file": "ncqp.json",
       "name": "North Carolina QSO Party (NCQP)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 23,
-      "sha256": "7b95adb2bfb4ab02d0fd8909005ebe9dc01072ed0fb6fba358ce54b95b2810ef"
+      "sha256": "525a9490c0c447d811f5cedb593e7384859defcb82124a1be59a734934c90cb5"
     },
     {
       "id": "neqp",
       "file": "neqp.json",
       "name": "New England QSO Party (NEQP)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 21,
-      "sha256": "780bfd1b38e5c702d3e671b6ce0d62a851fa86599e5691032dccbe5588c545c5"
+      "sha256": "78e82026d1edffe4e0a12289d6b20471293f96326a28206d86eed5596b7a0918"
     },
     {
       "id": "nyqp",
       "file": "nyqp.json",
       "name": "New York QSO Party (NYQP)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "91e76db91caf71feb5c217cdc575b41aefa4d4f31a4e27f3e5c9f1dcfa1c43c0"
+      "sha256": "48c81812ae778f8a44312c39eb2e181072570625c8eb2b5b7b6e855bfea15fbd"
     },
     {
       "id": "ocdx-cw",
       "file": "ocdx-cw.json",
       "name": "Oceania DX Contest – CW",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "7bf3f3876655e728084cf61e5ff28cb9807dfb1af85a73d7df01d85646c05e09"
+      "sha256": "29dc2465f11c081f6364e115455396e06e8f51233cbaa03769715d8dffc7ecb5"
     },
     {
       "id": "ocdx-ssb",
       "file": "ocdx-ssb.json",
       "name": "Oceania DX Contest – Phone",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "4017c57a909bd265581d16ecd003d5630fe640a9d6db303f37ccc4b45eb6c006"
+      "sha256": "c06f02b145f6a8aac81d91cb72c4533df0e235fa90338fcccfe6c53e2333e7d9"
     },
     {
       "id": "ohqp",
       "file": "ohqp.json",
       "name": "Ohio QSO Party (OhQP)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "09ef4db2b481a5892ec91eae55b56f2879fade3c803a8beb529e01f4121e6c79"
+      "sha256": "d783c8c0f67c411e05a4c2d15d029be36cfd2139db2a376b08bba3b17756ff69"
     },
     {
       "id": "okom-cw",
       "file": "okom-cw.json",
       "name": "OK/OM DX CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "6e7c07f18ea06bf217d235caff51089dfb950a51005bc3e1f6f0b6d87872f32b"
+      "sha256": "dbee539d3e98d5855bfc0ac36ba648bc1b27902cd89b06fbb25a60a38566285f"
     },
     {
       "id": "okom-ssb",
       "file": "okom-ssb.json",
       "name": "OK/OM DX SSB",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "c65b9604e8434045ce2dd2102e545e1b7e3313df10dddf68030eff52d6818b23"
+      "sha256": "fe6266b84a6f4fe6d1286a253a84d2b841910f0967eee66ab2118ba07c9c30c8"
     },
     {
       "id": "pacc",
       "file": "pacc.json",
       "name": "PACC Contest",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 16,
-      "sha256": "f74294d51f5afbb996642e21051dd458b7e69f6c8b2015dc53a047f417db8662"
+      "sha256": "a1874cfff83a414c89faa7a7496c3b0044d2dc5b8928ae3f8013d44120810a08"
     },
     {
       "id": "podxs-nmj",
       "file": "podxs-nmj.json",
       "name": "PODXS 070 Club New Member Jamboree",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 23,
-      "sha256": "26e32d96d088a30fe87234ffced6b3b281c53447500c7f4119c0d944dfffc897"
+      "sha256": "a420412142d7b2fa12d87f1b2e7496ef7b7d47733aebf01b345701818608f6de"
     },
     {
       "id": "podxs-pumpkin",
@@ -878,46 +878,46 @@
       "id": "podxs-stpat",
       "file": "podxs-stpat.json",
       "name": "PODXS 070 Club St. Patrick's Day Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 23,
-      "sha256": "2072a63b76f90fa486056e1ee7420a7f28352327e9981539f2ef33840bb362fb"
+      "sha256": "820d4c5ef12936bd35e429d7e60e74b4f06159dd212365ccfb982331e9f7afac"
     },
     {
       "id": "podxs-tp-dec",
       "file": "podxs-tp-dec.json",
       "name": "PODXS 070 Club Triple Play DOUBLEHEADER (Dezember)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "25c1e2a1399548b6112b20120b6a3d92379846f809848d223d18ce6bd7d1738e"
+      "sha256": "736ffc3ce52e7c9e0686d2e91147190e4e877786dacd3c3689109c195691d5dd"
     },
     {
       "id": "podxs-tp-nov",
       "file": "podxs-tp-nov.json",
       "name": "PODXS 070 Club Triple Play Low Band Sprint (November)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "3cf8cd521abd446141be62589041f82c34cdae2576a2709723946dd2a9afc5f8"
+      "sha256": "6b2d6f026af367db6b1183696b35911de61099e4a6955e2051ea4cc50389eed5"
     },
     {
       "id": "pskfest",
       "file": "pskfest.json",
       "name": "PODXS 070 Club PSKFest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "3974037bb5d0bff16e0fee3d21a71c65072a29eff9031dea11610f8a697a083f"
+      "sha256": "18cd50f7b43c5e68915f602b5eebe8c9a04598b10d3f6b3e7cc166b83c0a472b"
     },
     {
       "id": "rdxc",
       "file": "rdxc.json",
       "name": "Russian DX Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 6,
-      "sha256": "15fd017c3b284b0ea593b8c7217bf103273ac72148be4055a7e1fb1bca7b9587"
+      "sha256": "4e2d71dc16cc9a4aa4ea873d5b394206f024782a82721193fe33c067fbdc3d88"
     },
     {
       "id": "ref-cw",
@@ -941,154 +941,154 @@
       "id": "rsgb-160-feb",
       "file": "rsgb-160-feb.json",
       "name": "RSGB 1st 1.8 MHz Contest (Februar, CW + SSB)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "6ec498cae8fdb7ed553c387ef8b0d7fd2b1746e0521eca32fb7364a6c5352637"
+      "sha256": "c65233fefc697fed0ce337b19d998d15b4573d434d106f71f9514505c2a10e7e"
     },
     {
       "id": "rsgb-160-nov",
       "file": "rsgb-160-nov.json",
       "name": "RSGB 2nd 1.8 MHz Contest (November, CW)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "507ed29566cf9c919ed8526c9cc56896fe9bc028eb88a8f8406d565bc9efd380"
+      "sha256": "b127bd7087827a3b73634f48e10d86e3b8e5ab924d3b98e1661f6baa2d4bb371"
     },
     {
       "id": "sac-cw",
       "file": "sac-cw.json",
       "name": "Scandinavian Activity Contest CW",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "7d9135d7824ed18cec977175c006fae8713dd2c44721b2cc8bd184022f0d8b5c"
+      "sha256": "e792d3f5b13666b9e7eaa6f0a696ba4599b81bfeab15f813bc0102425fbe447b"
     },
     {
       "id": "sac-ssb",
       "file": "sac-ssb.json",
       "name": "Scandinavian Activity Contest SSB",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 18,
-      "sha256": "92cae365295f3ba28cb3fe5d133c0055e466a28e8972bac3bfa08f861337fb68"
+      "sha256": "462804bc5decd0471dc801eebffdd2c78242ae0ddd85189482b1e0192422f649"
     },
     {
       "id": "sartg-ny-rtty",
       "file": "sartg-ny-rtty.json",
       "name": "SARTG New Year RTTY Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "2dadd84a6ed41c0249b63ec0d6ce5c367905a950678fea8300f2347eb40f5c8e"
+      "sha256": "fc385722d39c79e89e996bdb268654e2dd9c830dc25660b541f3a1a7dc75d100"
     },
     {
       "id": "sartg-rtty",
       "file": "sartg-rtty.json",
       "name": "SARTG WW RTTY Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 19,
-      "sha256": "db93ccdc8ca7d69ad1cf3fe3e6c9a0630660414f51fc9fb402f4370361473de5"
+      "sha256": "5f34f703119514ddb776bb29b6a5dcf32219a18736e6579621621344be87a9f2"
     },
     {
       "id": "schwaben-kw",
       "file": "schwaben-kw.json",
       "name": "Schwaben-Contest – Kurzwelle (80/40 m)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 15,
-      "sha256": "d41bc1ed65d6d9be517f9df486a0d5fdb58b09aa7094c0ca5a6b73a8bf21b0c2"
+      "sha256": "46b83db8cae2062ab19fe55f0e28d912cef10a1b7b1ff4a94e9978cef52b6b44"
     },
     {
       "id": "schwaben-ukw",
       "file": "schwaben-ukw.json",
       "name": "Schwaben-Contest – UKW (2 m/70 cm)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 15,
-      "sha256": "5fc5e964cf05f7766b2d6531573535e29b082d91a382de6d4429e59600511889"
+      "sha256": "35c991f3c01db0b1c8346858ff8a631c0b0cc1a54ff31bfa49a2d83423e60da2"
     },
     {
       "id": "spdx",
       "file": "spdx.json",
       "name": "SP DX Contest",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "814984a7c4d9bd19089510db216f13e751eccf524298603062639a942c7b979d"
+      "sha256": "6f200c6090a50ab08b0bb8c06e9aabb0e3a0d6957567d450dfde902c7c8323e3"
     },
     {
       "id": "stew-perry",
       "file": "stew-perry.json",
       "name": "Stew Perry Topband Challenge",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 17,
-      "sha256": "937ba0eed86cd4d25773a2beec97d717eadc2e278dd56563b1acdb1512c0fe14"
+      "sha256": "0730419662b6e9623f587448126ada8a4c3034b2b13f0c6f5472aff6f18f15f1"
     },
     {
       "id": "txqp",
       "file": "txqp.json",
       "name": "Texas QSO Party (TQP)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "ccd00e17f2bb994c2b12859dbff4c13aa1be3c523b0d7e6854a9524fbfaf123e"
+      "sha256": "3dbfb93eaa431897b318ef3c462efc9ca1c755e0b75d98d75debba7ff49555b2"
     },
     {
       "id": "uba-cw",
       "file": "uba-cw.json",
       "name": "UBA DX CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "982fbd12dfe096e3d0fc70522b1560ff6cfc6e2943964c1b4b7d7cec655d6d58"
+      "sha256": "bf4ffa2e3bfdc35ef3b556c5e85b4ab19ea878c8feb85ce0a60c317d37fc5704"
     },
     {
       "id": "uba-ssb",
       "file": "uba-ssb.json",
       "name": "UBA DX SSB",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "477c45cae63edaaa7d0198b19ced3a9c7fffb290d1942403674e9103799bdce8"
+      "sha256": "06a84dc9fc8eedd3499447f9c31feed56ca26c61bcb1ba4a2b19212f27b58a83"
     },
     {
       "id": "ukei-cw",
       "file": "ukei-cw.json",
       "name": "UK/EI DX Contest – CW",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 22,
-      "sha256": "9c91c06139f65e245e416235a312f509eeca340e95a8f5acd50be5579805d7c6"
+      "sha256": "1dfce91a69081025e9d88bc9574c7617fa21d408ff5e5e8be049c8587f45f633"
     },
     {
       "id": "undx",
       "file": "undx.json",
       "name": "UN DX Contest (Kasachstan)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "852d2d12ab729879b92128b48bc5d48bb043df28261c289184cb82799380ccd2"
+      "sha256": "477dff35de71f96b9a87c5ad5ee2afc630472574c68135cb2f272769a5a5a829"
     },
     {
       "id": "vfdb-dlpx-cw",
       "file": "vfdb-dlpx-cw.json",
       "name": "VFDB DLPX-Contest – CW (Januar)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 24,
-      "sha256": "fbd206e0d6d90889034c4f6b570dcead5056c89559aa34f88912f5dd0164aa6f"
+      "sha256": "c64a0e3e82cc65eddc655058feca66757605364107019e3194b1688d865733fc"
     },
     {
       "id": "vfdb-dlpx-ssb",
       "file": "vfdb-dlpx-ssb.json",
       "name": "VFDB DLPX-Contest – SSB (März)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 24,
-      "sha256": "5eff943ed64f0a2a1143a11e68be179e340be0ec31cb8f3e2be8467f556fa257"
+      "sha256": "9b9c45e3037db60a1c7f0049114f50a947313d81334ad32b593547eea598045c"
     },
     {
       "id": "volta-rtty",
@@ -1103,91 +1103,91 @@
       "id": "wa-salmon-run",
       "file": "wa-salmon-run.json",
       "name": "Washington State Salmon Run",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 23,
-      "sha256": "ba5179b9b2f83697f6ae7de53e15c2916e6888398f2114976763ed8e1b72fa50"
+      "sha256": "12325fbe17f0655ed6c4b49bf72b2d218fd38f2416d6883523378edefb5c4de8"
     },
     {
       "id": "wae-cw",
       "file": "wae-cw.json",
       "name": "WAE DX CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 5,
-      "sha256": "45ab9183d51bc405e751543d9c9d1974a9b255998f85993f627ea2eebb67d359"
+      "sha256": "c04cc98dc43b58b63061bbd444a74dd3da7ae4c0e11b196fd0ba560d6409c78a"
     },
     {
       "id": "wae-rtty",
       "file": "wae-rtty.json",
       "name": "WAE DX Contest RTTY",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 13,
-      "sha256": "d102a0a6ffdc4b4e34b6d7baeaa2e96a86db21ce1048c63d01e379515c1eff49"
+      "sha256": "92da1aa79c66735051a5076fe193f04ae9791e8b7d032fd27ca7e513a927d577"
     },
     {
       "id": "wae-ssb",
       "file": "wae-ssb.json",
       "name": "WAE DX SSB",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 5,
-      "sha256": "e0206f39af851fce0294efefcbfd735aadc9ebc83c669c73293e5108282df6b1"
+      "sha256": "b04379ac92aee2658a05c8275db89fc068f7eff9cf9cf236b609604fae5462da"
     },
     {
       "id": "wag",
       "file": "wag.json",
       "name": "WAG (Worked All Germany)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 4,
-      "sha256": "9150b4654c2fb4ee71cd6e2fb7ad384d5c834a5da39a5a7ca185f78cad1f3eee"
+      "sha256": "aca656b45f73ae0527d3a37a149dbd87ad8c31646e352010aedb4c7855192891"
     },
     {
       "id": "wpx-cw",
       "file": "wpx-cw.json",
       "name": "CQ WPX CW",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 12,
-      "sha256": "a2c4e613d3477f99a6c13a58ce5ef261c019c04b23e1679a28f8d48c48efa2fe"
+      "sha256": "d4dffe2a133fdc937f5df407a6f7e62adc02b3f46892d6e4bdfc490526162fb6"
     },
     {
       "id": "wpx-rtty",
       "file": "wpx-rtty.json",
       "name": "CQ WPX RTTY",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 12,
-      "sha256": "bb9f811688dd435fc971a2b13c7965d26f54f21c96bbcbd806078525aab95116"
+      "sha256": "b59ebdbd9a43cb8682ffba2c5f8b7ea912fda6d02533c018ac2755a51aed8e81"
     },
     {
       "id": "wpx-ssb",
       "file": "wpx-ssb.json",
       "name": "CQ WPX SSB",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 12,
-      "sha256": "bc507fc14d98beb97316d36f39fb23d777873b71bf2cb83d0282cc68c02ab569"
+      "sha256": "34a75d048fd1f8856bb34a0d2951e7421c01c31b4c2973c2505bee77fbfbe902"
     },
     {
       "id": "ww-digi",
       "file": "ww-digi.json",
       "name": "WW Digi DX (FT4/FT8)",
-      "revision": 1,
+      "revision": 2,
       "rules_checked": "2026-11",
       "format": 1,
-      "sha256": "3464bcd8eda2fa6789e38344f224a05c0fd9b6646d47e7b0681d4276c62778d8"
+      "sha256": "0767e5b986627b07d469380b87be73c1da44d3452905eb274826b7a7631b68b7"
     },
     {
       "id": "yodx",
       "file": "yodx.json",
       "name": "YO DX HF Contest",
-      "revision": 2,
+      "revision": 3,
       "rules_checked": "2026-11",
       "format": 7,
-      "sha256": "f4ab25d24422662597ed8eddf38674c2ba6662536e5dcb995c3a7d4d82657043"
+      "sha256": "0142a4093b4743cd0fd065b23725f567e68530c31eb9e8f640f9910a44d4434d"
     }
   ]
 }

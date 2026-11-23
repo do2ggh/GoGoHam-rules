@@ -1,11 +1,12 @@
 {
   "format": 12,
-  "revision": 2,
+  "revision": 3,
   "id": "cqww-cw",
   "name": "CQ WW DX CW",
   "cabrillo_name": "CQ-WW-CW",
   "rules_url": "https://www.cqww.com/rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://cqww.com/logcheck/", "deadline": {"hours": 48}, "note": {"de": "Der Eingang wird per E-Mail bestätigt.", "en": "You get an e-mail confirming receipt."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "last_full",
     "month": 11,

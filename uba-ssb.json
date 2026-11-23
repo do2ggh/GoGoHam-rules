@@ -1,11 +1,12 @@
 {
   "format": 7,
-  "revision": 2,
+  "revision": 3,
   "id": "uba-ssb",
   "name": "UBA DX SSB",
   "cabrillo_name": "UBA-DX-SSB",
   "rules_url": "https://www.uba.be/en/hf/contest-rules/uba-dx-contest",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://contestupload.uba.be/", "deadline": {"hours": 83}, "checked": "2026-11"},
   "schedule": {"weekend": "saturday", "nth": -1, "month": 1, "start_hour": 13, "hours": 24},
   "bands": ["80", "40", "20", "15", "10"],
   "modes": ["PH"],

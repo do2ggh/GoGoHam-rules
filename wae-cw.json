@@ -1,11 +1,12 @@
 {
   "format": 5,
-  "revision": 2,
+  "revision": 3,
   "id": "wae-cw",
   "name": "WAE DX CW",
   "cabrillo_name": "DARC-WAEDC-CW",
   "rules_url": "https://www.darc.de/der-club/referate/conteste/wae-dx-contest/en/wae-rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://dxhf2.darc.de/~waecwlog/upload.cgi?form=referat&lang=en", "deadline": {"days": 7, "time": "23:59"}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 2,

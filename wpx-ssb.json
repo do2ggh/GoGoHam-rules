@@ -1,11 +1,12 @@
 {
   "format": 12,
-  "revision": 2,
+  "revision": 3,
   "id": "wpx-ssb",
   "name": "CQ WPX SSB",
   "cabrillo_name": "CQ-WPX-SSB",
   "rules_url": "https://www.cqwpx.com/rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://cqwpx.com/logcheck/", "deadline": {"hours": 48}, "note": {"de": "Der Eingang wird per E-Mail bestätigt.", "en": "You get an e-mail confirming receipt."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "last_full",
     "month": 3,

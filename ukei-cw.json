@@ -1,11 +1,12 @@
 {
   "format": 22,
-  "revision": 1,
+  "revision": 2,
   "id": "ukei-cw",
   "name": "UK/EI DX Contest – CW",
   "cabrillo_name": "UKEI-DX",
   "rules_url": "https://www.ukeicc.com/dx-contest-rules.php",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://logs.ukeicc.com/cgi-bin/hfenter.pl?Contest=DX%20CW%20Contest", "deadline": {"hours": 24}, "checked": "2026-11"},
   "schedule": {
     "weekend": "last_full",
     "month": 4,

@@ -1,11 +1,12 @@
 {
   "format": 19,
-  "revision": 1,
+  "revision": 2,
   "id": "sartg-rtty",
   "name": "SARTG WW RTTY Contest",
   "cabrillo_name": "SARTG-RTTY",
   "rules_url": "https://www.sartg.com/contest/wwrules.htm",
   "rules_checked": "2026-11",
+  "submit": {"email": "contest@sartg.com", "upload_url": "https://ua9qcq.com/submit_log.php", "deadline": {"month": 9, "day": 12}, "note": {"de": "Dateiname: Rufzeichen.log.", "en": "File name: yourcall.log."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 3,

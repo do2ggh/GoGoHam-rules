@@ -1,11 +1,12 @@
 {
   "format": 23,
-  "revision": 1,
+  "revision": 2,
   "id": "ncqp",
   "name": "North Carolina QSO Party (NCQP)",
   "cabrillo_name": "NC-QSO-PARTY",
   "rules_url": "http://ncqsoparty.org/rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "http://ncqsoparty.org/logs/", "note": {"de": "Im Formular die Kategorie auswählen.", "en": "Pick your category in the form."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": -1,

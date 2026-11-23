@@ -1,11 +1,12 @@
 {
   "format": 18,
-  "revision": 1,
+  "revision": 2,
   "id": "aoec-160",
   "name": "All Austrian 160m Contest (AOEC)",
   "cabrillo_name": "AOEC",
   "rules_url": "https://www.oevsv.at/funkbetrieb/contests-wettbewerbe/contestshf/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://aoec-auswertung.oevsv.at/", "deadline": {"days": 7, "time": "23:59"}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 3,

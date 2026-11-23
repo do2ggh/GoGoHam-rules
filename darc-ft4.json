@@ -1,11 +1,12 @@
 {
   "format": 9,
-  "revision": 2,
+  "revision": 3,
   "id": "darc-ft4",
   "name": "DARC FT4 Contest",
   "cabrillo_name": "FT4",
   "rules_url": "https://www.darc.de/der-club/referate/conteste/ft4-contest/ft4-rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://dxhf2.darc.de/~ft4log/upload.cgi?form=referat&lang=de", "deadline": {"days": 7}, "checked": "2026-11"},
   "schedule": {
     "weekend": "weekday",
     "weekday": 1,

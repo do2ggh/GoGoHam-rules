@@ -1,11 +1,12 @@
 {
   "format": 4,
-  "revision": 2,
+  "revision": 3,
   "id": "darc-xmas",
   "name": "DARC Weihnachtswettbewerb (XMAS)",
   "cabrillo_name": "XMAS",
   "rules_url": "https://www.darc.de/der-club/referate/conteste/weihnachtswettbewerb/regeln/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://dxhf2.darc.de/~xmaslog/upload.cgi?form=referat&lang=de", "deadline": {"days": 7}, "checked": "2026-11"},
   "schedule": {"weekend": "date", "month": 12, "day": 26, "start_hour": 8, "start_minute": 30,
                "hours": 2, "minutes": 30},
   "bands": ["80", "40"],

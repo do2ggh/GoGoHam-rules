@@ -1,11 +1,12 @@
 {
   "format": 22,
-  "revision": 1,
+  "revision": 2,
   "id": "ohqp",
   "name": "Ohio QSO Party (OhQP)",
   "cabrillo_name": "MRRC-OHQP",
   "rules_url": "https://www.ohqp.org/index.php/rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://www.ohqp.org/index.php/submit-log/", "deadline": {"days": 7}, "note": {"de": "Das Formular fragt Kategorie, Standort und Club ab.", "en": "The form asks for category, location and club."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 4,

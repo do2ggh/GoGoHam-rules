@@ -1,11 +1,12 @@
 {
   "format": 17,
-  "revision": 2,
+  "revision": 3,
   "id": "arrl-160",
   "name": "ARRL 160 m",
   "cabrillo_name": "ARRL-160",
   "rules_url": "https://www.arrl.org/160-meter",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://contest-log-submission.arrl.org/", "deadline": {"days": 7}, "note": {"de": "Auf der Upload-Seite links den Contest auswählen.", "en": "Pick the contest on the left of the upload page."}, "checked": "2026-11"},
   "schedule": {"weekend": "full", "nth": 1, "month": 12, "start_day": -1, "start_hour": 22, "hours": 42},
   "bands": ["160"],
   "modes": ["CW"],

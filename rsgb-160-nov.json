@@ -1,11 +1,12 @@
 {
   "format": 22,
-  "revision": 1,
+  "revision": 2,
   "id": "rsgb-160-nov",
   "name": "RSGB 2nd 1.8 MHz Contest (November, CW)",
   "cabrillo_name": "RSGB-160",
   "rules_url": "https://www.rsgbcc.org/hf/rules/2026/r160m.shtml",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://www.rsgbcc.org/cgi-bin/hfenter.pl", "deadline": {"days": 1, "time": "23:59"}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 3,

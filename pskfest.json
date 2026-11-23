@@ -1,11 +1,12 @@
 {
   "format": 22,
-  "revision": 1,
+  "revision": 2,
   "id": "pskfest",
   "name": "PODXS 070 Club PSKFest",
   "cabrillo_name": "",
   "rules_url": "http://www.podxs070.com/o7o-club-sponsored-contests/pskfest",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "http://www.podxs070.com/pskfest-uploader", "deadline": {"days": 7}, "note": {"de": "Die Upload-Seite wird erst zum Contest-Beginn freigeschaltet.", "en": "The upload page opens when the contest starts."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 1,

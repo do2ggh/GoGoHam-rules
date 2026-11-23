@@ -1,11 +1,12 @@
 {
   "format": 7,
-  "revision": 1,
+  "revision": 2,
   "id": "ea-majestad-cw",
   "name": "S.M. El Rey de España CW (King of Spain)",
   "cabrillo_name": "EA-MAJESTAD-CW",
   "rules_url": "https://concursos.ure.es/en/?p=63",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://concursos.ure.es/en/logs/", "deadline": {"days": 15}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 3,

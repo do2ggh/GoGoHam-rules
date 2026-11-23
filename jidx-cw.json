@@ -1,11 +1,12 @@
 {
   "format": 18,
-  "revision": 1,
+  "revision": 2,
   "id": "jidx-cw",
   "name": "JIDX CW",
   "cabrillo_name": "JIDX-CW",
   "rules_url": "https://jidx.org/jidxrule-e.html",
   "rules_checked": "2026-11",
+  "submit": {"email": "cw@jidx.org", "upload_url": "https://jidx.org/upload/uplog.html", "note": {"de": "Frist: ein Monat nach Contest-Ende.", "en": "Deadline: one month after the contest."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 2,

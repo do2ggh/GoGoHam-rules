@@ -1,11 +1,12 @@
 {
   "format": 21,
-  "revision": 1,
+  "revision": 2,
   "id": "neqp",
   "name": "New England QSO Party (NEQP)",
   "cabrillo_name": "NEQP",
   "rules_url": "https://neqp.org/rules/",
   "rules_checked": "2026-11",
+  "submit": {"email": "logs@neqp.org", "upload_url": "https://neqp.contesting.com/neqpsubmitlog.php", "deadline": {"days": 30}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 1,

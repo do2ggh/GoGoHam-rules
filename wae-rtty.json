@@ -1,11 +1,12 @@
 {
   "format": 13,
-  "revision": 2,
+  "revision": 3,
   "id": "wae-rtty",
   "name": "WAE DX Contest RTTY",
   "cabrillo_name": "DARC-WAEDC-RTTY",
   "rules_url": "https://www.darc.de/der-club/referate/conteste/wae-dx-contest/en/wae-rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://dxhf2.darc.de/~waerttylog/upload.cgi?form=referat&lang=en", "deadline": {"days": 7, "time": "23:59"}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 2,

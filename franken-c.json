@@ -1,11 +1,12 @@
 {
   "format": 16,
-  "revision": 2,
+  "revision": 3,
   "id": "franken-c",
   "name": "Frankencontest – Klasse C: 80 m CW, 100 Watt",
   "cabrillo_name": "DARC-FRANKEN",
   "rules_url": "https://www.darc.de/der-club/distrikte/b/frankencontest/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://www.dxhf2.darc.de/~frankenlog/upload.cgi", "note": {"de": "Für jede Teilnehmerklasse ein eigenes Log einreichen.", "en": "Send a separate log for each entry class."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 2,

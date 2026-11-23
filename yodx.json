@@ -1,11 +1,12 @@
 {
   "format": 7,
-  "revision": 2,
+  "revision": 3,
   "id": "yodx",
   "name": "YO DX HF Contest",
   "cabrillo_name": "YO-DX-HF",
   "rules_url": "https://yodx.ro/rules.php",
   "rules_checked": "2026-11",
+  "submit": {"email": "logs@yodx.ro", "upload_url": "https://yodx.ro/upload.php", "deadline": {"days": 7}, "note": {"de": "Dateiname: Rufzeichen.log oder .cbr (z. B. YO3KAA.log).", "en": "File name: yourcall.log or .cbr (e.g. YO3KAA.log)."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 4,

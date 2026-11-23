@@ -1,11 +1,12 @@
 {
   "format": 24,
-  "revision": 1,
+  "revision": 2,
   "id": "vfdb-dlpx-ssb",
   "name": "VFDB DLPX-Contest – SSB (März)",
   "cabrillo_name": "VFDB-DLPX",
   "rules_url": "https://www.vfdb.org/files/referate/funkbetrieb/ausschreibungen/VFDB_DLPX-Contest.pdf",
   "rules_checked": "2026-11",
+  "submit": {"email": "dl6on@gmx.de", "deadline": {"days": 7}, "note": {"de": "Alle Formate außer ADIF und PDF; auch per Post möglich.", "en": "Any format except ADIF and PDF; post is also possible."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 3,

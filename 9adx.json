@@ -1,11 +1,12 @@
 {
   "format": 11,
-  "revision": 1,
+  "revision": 2,
   "id": "9adx",
   "name": "9A DX Contest (Croatian DX)",
   "cabrillo_name": "9A-DX",
   "rules_url": "https://9adx-contest.com/rules.php",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://www.hamradio.hr/hfrobot/", "deadline": {"days": 8}, "note": {"de": "Dateiname: Rufzeichen.log (z. B. DL1ABC.log).", "en": "File name: yourcall.log (e.g. DL1ABC.log)."}, "checked": "2026-11"},
   "schedule": {"weekend": "full", "nth": 3, "month": 12, "start_hour": 14, "hours": 24},
   "bands": ["160", "80", "40", "20", "15", "10"],
   "modes": ["CW", "PH"],

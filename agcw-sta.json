@@ -1,11 +1,12 @@
 {
   "format": 24,
-  "revision": 1,
+  "revision": 2,
   "id": "agcw-sta",
   "name": "AGCW Schlackertasten-Abend (STA)",
   "cabrillo_name": "AGCW-STA",
   "rules_url": "https://www.agcw.de/contest/sta/",
   "rules_checked": "2026-11",
+  "submit": {"email": "semiautomatic@agcw.de", "upload_url": "https://www.agcw.de/contest/sta/", "deadline": {"days": 14}, "note": {"de": "E-Mail oder Formular unten auf der Seite.", "en": "E-mail or the form at the bottom of the page."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "weekday",
     "weekday": 2,

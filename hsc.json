@@ -1,11 +1,12 @@
 {
   "format": 15,
-  "revision": 1,
+  "revision": 2,
   "id": "hsc",
   "name": "HSC CW Contest (High Speed Club)",
   "cabrillo_name": "HSC",
   "rules_url": "https://hsc.lima-city.de/en/contests.html",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://sites.google.com/view/hsc-contest", "deadline": {"days": 14}, "checked": "2026-11"},
   "schedule": {
     "weekend": "sunday",
     "nth": -1,

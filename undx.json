@@ -1,11 +1,12 @@
 {
   "format": 7,
-  "revision": 1,
+  "revision": 2,
   "id": "undx",
   "name": "UN DX Contest (Kasachstan)",
   "cabrillo_name": "UN DX",
   "rules_url": "https://undxc.kz/rules-eng/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://www.ua9qcq.com/submit_log.php?lang=en", "deadline": {"days": 15}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 3,

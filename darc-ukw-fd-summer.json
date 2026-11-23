@@ -1,10 +1,11 @@
 {
   "format": 10,
-  "revision": 1,
+  "revision": 2,
   "id": "darc-ukw-fd-summer",
   "name": "DARC UKW-Sommer-Fieldday",
   "rules_url": "https://www.darc.de/der-club/referate/conteste/ukw/tnukwcontest003/tnukwcontest007004/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://dxhf2.darc.de/~ukwlog/upload.cgi?form=referat&lang=de", "deadline": {"days": 7, "time": "23:59"}, "note": {"de": "Jede Band-Datei einzeln hochladen (EDI).", "en": "Upload each band file separately (EDI)."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 1,

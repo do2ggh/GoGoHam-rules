@@ -1,11 +1,12 @@
 {
   "format": 12,
-  "revision": 1,
+  "revision": 2,
   "id": "wpx-rtty",
   "name": "CQ WPX RTTY",
   "cabrillo_name": "CQ-WPX-RTTY",
   "rules_url": "https://www.cqwpxrtty.com/rules.htm",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://cqwpxrtty.com/logcheck/", "deadline": {"hours": 48}, "note": {"de": "Der Eingang wird per E-Mail bestätigt.", "en": "You get an e-mail confirming receipt."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 2,

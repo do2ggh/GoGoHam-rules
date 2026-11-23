@@ -1,11 +1,12 @@
 {
   "format": 19,
-  "revision": 1,
+  "revision": 2,
   "id": "cqww-vhf-digi",
   "name": "CQ WW VHF Digital",
   "cabrillo_name": "CQ-VHF-DIGI",
   "rules_url": "https://www.cqww-vhf.com/rules.htm",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://cqww-vhf.com/logcheck/", "note": {"de": "Der Eingang wird per E-Mail bestätigt.", "en": "You get an e-mail confirming receipt."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 3,

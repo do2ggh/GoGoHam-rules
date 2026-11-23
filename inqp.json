@@ -1,11 +1,12 @@
 {
   "format": 22,
-  "revision": 1,
+  "revision": 2,
   "id": "inqp",
   "name": "Indiana QSO Party (INQP)",
   "cabrillo_name": "IN-QSO-PARTY",
   "rules_url": "http://www.hdxcc.org/inqp/rules.html",
   "rules_checked": "2026-11",
+  "submit": {"email": "inqplogs@fastmail.com", "deadline": {"month": 6, "day": 1}, "note": {"de": "Dateiname: Rufzeichen.LOG (z. B. N9NS.LOG).", "en": "File name: yourcall.LOG (e.g. N9NS.LOG)."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 1,

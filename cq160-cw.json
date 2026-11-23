@@ -1,11 +1,12 @@
 {
   "format": 2,
-  "revision": 2,
+  "revision": 3,
   "id": "cq160-cw",
   "name": "CQ WW 160 m CW",
   "cabrillo_name": "CQ-160-CW",
   "rules_url": "https://www.cq160.com/rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://cq160.com/logcheck/", "deadline": {"days": 5}, "note": {"de": "Der Eingang wird per E-Mail bestätigt.", "en": "You get an e-mail confirming receipt."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "last_full",
     "month": 1,

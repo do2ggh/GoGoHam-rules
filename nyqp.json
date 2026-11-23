@@ -1,11 +1,12 @@
 {
   "format": 22,
-  "revision": 1,
+  "revision": 2,
   "id": "nyqp",
   "name": "New York QSO Party (NYQP)",
   "cabrillo_name": "NY-QSO-PARTY",
   "rules_url": "https://nyqp.org/wordpress/nyqp-rules/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://nyqp.contesting.com/nyqpsubmitlog.php", "deadline": {"days": 14}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 3,

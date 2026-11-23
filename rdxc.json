@@ -1,11 +1,12 @@
 {
   "format": 6,
-  "revision": 1,
+  "revision": 2,
   "id": "rdxc",
   "name": "Russian DX Contest",
   "cabrillo_name": "RDXC",
   "rules_url": "https://rdxc.org/rules_eng",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://ua9qcq.com/submit_log.php", "deadline": {"days": 14, "time": "23:59"}, "note": {"de": "Dateiname: Rufzeichen.log oder .cbr.", "en": "File name: yourcall.log or .cbr."}, "checked": "2026-11"},
   "schedule": {"weekend": "full", "nth": 3, "month": 3, "start_hour": 12, "hours": 24},
   "bands": ["160", "80", "40", "20", "15", "10"],
   "modes": ["PH", "CW"],

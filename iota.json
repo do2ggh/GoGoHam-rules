@@ -1,11 +1,12 @@
 {
   "format": 6,
-  "revision": 1,
+  "revision": 2,
   "id": "iota",
   "name": "RSGB IOTA Contest",
   "cabrillo_name": "RSGB-IOTA",
   "rules_url": "https://www.rsgbcc.org/hf/iota.shtml",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://www.rsgbcc.org/cgi-bin/hfenter.pl?Contest=IOTA%20Contest", "deadline": {"days": 5}, "checked": "2026-11"},
   "schedule": {"weekend": "last_full", "month": 7, "start_hour": 12, "hours": 24},
   "bands": ["80", "40", "20", "15", "10"],
   "modes": ["PH", "CW"],

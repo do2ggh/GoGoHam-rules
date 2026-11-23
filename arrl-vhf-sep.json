@@ -1,11 +1,12 @@
 {
   "format": 19,
-  "revision": 1,
+  "revision": 2,
   "id": "arrl-vhf-sep",
   "name": "ARRL September VHF",
   "cabrillo_name": "ARRL-VHF-SEP",
   "rules_url": "https://contests.arrl.org/ContestRules/JanJunSep-VHF-Rules.pdf",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://contest-log-submission.arrl.org/", "deadline": {"days": 10}, "note": {"de": "Auf der Upload-Seite links den Contest auswählen.", "en": "Pick the contest on the left of the upload page."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 2,

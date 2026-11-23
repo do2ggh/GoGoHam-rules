@@ -1,11 +1,12 @@
 {
   "format": 18,
-  "revision": 1,
+  "revision": 2,
   "id": "canada-day",
   "name": "RAC Canada Day Contest",
   "cabrillo_name": "CANADA-DAY",
   "rules_url": "https://www.rac.ca/canadaday/",
   "rules_checked": "2026-11",
+  "submit": {"email": "canadaday@rac.ca", "upload_url": "https://contest.rac.ca/index.php", "deadline": {"days": 14, "time": "23:59"}, "note": {"de": "Upload bevorzugt. Dateiname: Rufzeichen.LOG, .CBR oder .TXT.", "en": "Upload preferred. File name: yourcall.LOG, .CBR or .TXT."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "date",
     "month": 7,

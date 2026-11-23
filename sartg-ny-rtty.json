@@ -1,11 +1,12 @@
 {
   "format": 19,
-  "revision": 1,
+  "revision": 2,
   "id": "sartg-ny-rtty",
   "name": "SARTG New Year RTTY Contest",
   "cabrillo_name": "SARTG-NY-RTTY",
   "rules_url": "https://www.sartg.com/contest/nyrules.htm",
   "rules_checked": "2026-11",
+  "submit": {"email": "contest@sartg.com", "upload_url": "https://ua9qcq.com/submit_log.php", "deadline": {"month": 1, "day": 31}, "checked": "2026-11"},
   "schedule": {
     "weekend": "date",
     "day": 1,

@@ -1,11 +1,12 @@
 {
   "format": 14,
-  "revision": 2,
+  "revision": 3,
   "id": "agcw-qrp-party",
   "name": "AGCW QRP/QRP-Party",
   "cabrillo_name": "AGCW QRP",
   "rules_url": "https://www.agcw.de/contest/qrp-qrp/",
   "rules_checked": "2026-11",
+  "submit": {"email": "qrp-party@agcw.de", "deadline": {"days": 14}, "note": {"de": "Dateiname am besten mit Rufzeichen und Klasse (z. B. DJ4FV_A.cbr). Kein ADIF.", "en": "Best name the file with call and class (e.g. DJ4FV_A.cbr). No ADIF."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "date",
     "month": 5,

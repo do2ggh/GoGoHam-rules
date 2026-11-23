@@ -1,11 +1,12 @@
 {
   "format": 24,
-  "revision": 1,
+  "revision": 2,
   "id": "agcw-htp-80",
   "name": "AGCW Handtastenparty 80 m (Februar)",
   "cabrillo_name": "AGCW-HTP",
   "rules_url": "https://www.agcw.de/contest/htp/",
   "rules_checked": "2026-11",
+  "submit": {"email": "htp@agcw.de", "deadline": {"day_of_month": 31, "months": 0}, "note": {"de": "Die AGCW empfiehlt eine STF-Datei; ob Cabrillo angenommen wird, steht nicht in der Ausschreibung.", "en": "The AGCW recommends an STF file; the rules do not say whether Cabrillo is accepted."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 1,

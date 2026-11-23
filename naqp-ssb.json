@@ -1,11 +1,12 @@
 {
   "format": 18,
-  "revision": 1,
+  "revision": 2,
   "id": "naqp-ssb",
   "name": "North American QSO Party SSB",
   "cabrillo_name": "NAQP-SSB",
   "rules_url": "https://ncjweb.com/naqp/",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://ncjweb.com/naqplogsubmit/", "deadline": {"days": 7}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 3,

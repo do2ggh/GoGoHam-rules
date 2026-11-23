@@ -1,11 +1,12 @@
 {
   "format": 13,
-  "revision": 1,
+  "revision": 2,
   "id": "arrl-rtty",
   "name": "ARRL RTTY Roundup",
   "cabrillo_name": "ARRL-RTTY",
   "rules_url": "https://www.arrl.org/rtty-roundup",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "https://contest-log-submission.arrl.org/", "deadline": {"days": 7}, "note": {"de": "Auf der Upload-Seite links den Contest auswählen.", "en": "Pick the contest on the left of the upload page."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "full",
     "nth": 1,

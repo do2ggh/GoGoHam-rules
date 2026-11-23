@@ -1,11 +1,12 @@
 {
   "format": 22,
-  "revision": 1,
+  "revision": 2,
   "id": "podxs-tp-dec",
   "name": "PODXS 070 Club Triple Play DOUBLEHEADER (Dezember)",
   "cabrillo_name": "",
   "rules_url": "http://www.podxs070.com/o7o-club-sponsored-contests/triple-play-low-band-sprint",
   "rules_checked": "2026-11",
+  "submit": {"upload_url": "http://www.podxs070.com/triple-play-uploader", "deadline": {"days": 7}, "note": {"de": "Das Formular fragt Leistung und Startzeit des 6-Stunden-Blocks ab.", "en": "The form asks for power and the start time of your 6-hour block."}, "checked": "2026-11"},
   "schedule": {
     "weekend": "saturday",
     "nth": 2,
