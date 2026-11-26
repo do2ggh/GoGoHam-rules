@@ -258,7 +258,16 @@
         "uba-ssb"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "d40c3a888983f35df011edd579c38ae0b0a780dedbd65a64d56ea2bb8f13d02e"
+      "fingerprint": "3788811fbde5f640f393dde0db4795e48ef2c0ff7e37d5897488d8bdfccd7a48",
+      "section": {
+        "from": "UBA DX Contest \\d{4}",
+        "until": [
+          [
+            "^Home$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "pacc",
@@ -399,7 +408,24 @@
         "agcw-hny"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
+      "fingerprint": "c4940574f73b2076f5a33ee63cea2253e11532b9716cdbddf36df5a922be96fa",
+      "section": {
+        "from": "Happy New Year Contest",
+        "until": [
+          [
+            "^\\+\\+\\+",
+            1
+          ],
+          [
+            ".*Weiterlesen \\d{2}\\.\\d{2}\\.\\d{4}$",
+            1
+          ],
+          [
+            "^Cookie-Zustimmung verwalten$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "yodx",
@@ -419,7 +445,20 @@
         "ea-majestad-cw"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "1b8ecb9e19e21838fca3f44f0be2bc52bb5cd57a908e036e79e4ff337deb840c"
+      "fingerprint": "c2fc98e4f5e726d99b62734a514c2f059a53b26d1760e10eb8efb4a00f466fd8",
+      "section": {
+        "from": "(Sponsored by:|Organized by:|Organización\\.-).*",
+        "until": [
+          [
+            "^Tweet$",
+            0
+          ],
+          [
+            "^Main Menu$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "ea-majestad-ssb",
@@ -429,7 +468,20 @@
         "ea-majestad-ssb"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "d651ede1aa571c683350dcc8962129c94cd2a944478372e6b910357a0f3f3c16"
+      "fingerprint": "6a84fabd6bf9c763626ead749efe7027acf5b42443ed65893d2925c6b35ea111",
+      "section": {
+        "from": "(Sponsored by:|Organized by:|Organización\\.-).*",
+        "until": [
+          [
+            "^Tweet$",
+            0
+          ],
+          [
+            "^Main Menu$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "gnu-licenses",
@@ -439,7 +491,20 @@
       "watch": "text",
       "contests": [],
       "checked": "2026-11-26",
-      "fingerprint": "062b0861db241b1f1bd2378970e0da88a4e9a21f8bed68e823234c44c6990e0d"
+      "fingerprint": "4800ad2d3cfb7b0465a979f20bc5d6dd532c0219c727cb16515743cffea37531",
+      "section": {
+        "from": "Table of Contents",
+        "until": [
+          [
+            "^▲$",
+            0
+          ],
+          [
+            "^BACK TO TOP",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "cc-licenses",
@@ -449,7 +514,11 @@
       "watch": "text",
       "contests": [],
       "checked": "2026-11-26",
-      "fingerprint": "8cd6839564fd3c289d8a84b7eeeee07e9e6311f6835bb1a707d20dfbe85c2fa8"
+      "fingerprint": "f521325c6f36a84980fe00242fe890bf7bdf891a9977ff49b1d906294d45987c",
+      "section": {
+        "from": "Public Domain List",
+        "until": []
+      }
     },
     {
       "id": "cqww-rtty",
@@ -499,7 +568,24 @@
         "agcw-qrp"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
+      "fingerprint": "8500c73da00cc1a3bef4070e8a2cb8980f9c7f70f2b19ace83fa0f3a8be4b357",
+      "section": {
+        "from": "QRP-Contest",
+        "until": [
+          [
+            "^\\+\\+\\+",
+            1
+          ],
+          [
+            ".*Weiterlesen \\d{2}\\.\\d{2}\\.\\d{4}$",
+            1
+          ],
+          [
+            "^Cookie-Zustimmung verwalten$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "agcw-qrp-party",
@@ -509,7 +595,24 @@
         "agcw-qrp-party"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
+      "fingerprint": "69b563d2ecedb7816cecf24acf7c8f19130195ce245d3b4c587ca21758f25bc9",
+      "section": {
+        "from": "QRP/QRP-Party",
+        "until": [
+          [
+            "^\\+\\+\\+",
+            1
+          ],
+          [
+            ".*Weiterlesen \\d{2}\\.\\d{2}\\.\\d{4}$",
+            1
+          ],
+          [
+            "^Cookie-Zustimmung verwalten$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "franken",
@@ -603,7 +706,10 @@
         "schwaben-ukw"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "ba31c5da1c9675573b34b344ea068964c7fb315e32383c5ccd67c7341d1599f4"
+      "fingerprint": "c2bcbfe97c8409b0f8056276d7196c437b45342f4a131e22df8480d669069e63",
+      "ignore": [
+        "\\b\\d{1,2}\\.\\d{1,2}\\.\\d{4},?\\s+\\d{1,2}:\\d{2}\\b"
+      ]
     },
     {
       "id": "schwaben-musterlog",
@@ -712,14 +818,14 @@
     },
     {
       "id": "dig-qso-party",
-      "url": "https://dig-contest.de/rules",
+      "url": "https://dig-contest.de/rules/1",
       "watch": "text",
       "contests": [
         "dig-ssb",
         "dig-cw"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "a1f4676b1f5b352b5506384feb183ebfdf2441b1a48a3cfaf0d757a5fe30eea3"
+      "fingerprint": "933ebd9dd0bc935d2764094d0402e8a69397c43d387ff30e5aab9360e459ce30"
     },
     {
       "id": "dtc",
@@ -729,7 +835,24 @@
         "dtc"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
+      "fingerprint": "d97d300415d13f27a012338772ad04141af3ce355cda2e1191619b227ff70abd",
+      "section": {
+        "from": "Deutscher Telegrafie Contest \\(DTC\\)",
+        "until": [
+          [
+            "^\\+\\+\\+",
+            1
+          ],
+          [
+            ".*Weiterlesen \\d{2}\\.\\d{2}\\.\\d{4}$",
+            1
+          ],
+          [
+            "^Cookie-Zustimmung verwalten$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "aoec-160",
@@ -853,7 +976,20 @@
         "ea-rtty"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "accc340d8f5f6ce34377c330976f980d89473f2ec3453d616cd7375a9c61c74a"
+      "fingerprint": "177f255c7b23cc4276d497a694bf6f36cd090f8b42caaa068a4dd7753df8f4c2",
+      "section": {
+        "from": "(Sponsored by:|Organized by:|Organización\\.-).*",
+        "until": [
+          [
+            "^Tweet$",
+            0
+          ],
+          [
+            "^Main Menu$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "ure-eapsk63",
@@ -863,7 +999,20 @@
         "ea-psk63"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "e17ae4bb2f3a05a85c15fbd58622230b2c1ae3aded6bf2a97708834b1879e4f5"
+      "fingerprint": "3f4430fc3c4526dca6a5f610d4c68f331e0a74099c0c05c0c8f26cc53dd51050",
+      "section": {
+        "from": "(Sponsored by:|Organized by:|Organización\\.-).*",
+        "until": [
+          [
+            "^Tweet$",
+            0
+          ],
+          [
+            "^Main Menu$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "jarl-ww-rtty",
@@ -1194,7 +1343,24 @@
         "agcw-htp-40"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
+      "fingerprint": "6203dfca3b11d3baa4a96f7b43fbf3a68869f8de0bb8f8e4c3db92744e6991a7",
+      "section": {
+        "from": "Handtastenparty",
+        "until": [
+          [
+            "^\\+\\+\\+",
+            1
+          ],
+          [
+            ".*Weiterlesen \\d{2}\\.\\d{2}\\.\\d{4}$",
+            1
+          ],
+          [
+            "^Cookie-Zustimmung verwalten$",
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "agcw-sta",
@@ -1204,7 +1370,24 @@
         "agcw-sta"
       ],
       "checked": "2026-11-26",
-      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
+      "fingerprint": "43e1fcb0c6197d4fc57091440bbc94655324a7eab63800f46cdaa2185307ce28",
+      "section": {
+        "from": "Schlackertastenabend",
+        "until": [
+          [
+            "^\\+\\+\\+",
+            1
+          ],
+          [
+            ".*Weiterlesen \\d{2}\\.\\d{2}\\.\\d{4}$",
+            1
+          ],
+          [
+            "^Cookie-Zustimmung verwalten$",
+            0
+          ]
+        ]
+      }
     }
   ]
 }

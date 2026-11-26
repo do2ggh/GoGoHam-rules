@@ -141,3 +141,28 @@ def test_license_page_issue(tmp_path, monkeypatch):
     assert w.issue_for(same) is None
     err = w.issue_for({"doc": doc, "status": "error", "error": "HTTP 404"})
     assert err[0] == "Wächter: Lizenzseite nicht erreichbar – GNU-Lizenzen (GPL)"
+
+
+def test_section_cuts_page_edges():
+    """2026-11-26: nur der Ausschreibungs-Teil zählt – Ränder (Nachrichten, Anrisse) nicht."""
+    page = ("Titel – AGCW\n+++ Neuigkeit +++\nRead More\nHandtastenparty\nWertung\nKlasse A: 9 Punkte\n"
+            "Abgabe\nBis Monatsende.\nErgebnis HTP veröffentlicht\n+++ HTP Ergebnisse Weiterlesen 07.10.2026\n"
+            "Cookie-Zustimmung verwalten\n")
+    doc = {"section": {"from": "Handtastenparty",
+                       "until": [["^\\+\\+\\+", 1], ["^Cookie-Zustimmung verwalten$", 0]]}}
+    out = w.section(doc, page)
+    assert out.startswith("Handtastenparty\n") and out.endswith("Bis Monatsende.\n")
+    assert "Neuigkeit" not in out and "Ergebnis" not in out
+    # anderer Rand, gleiche Ausschreibung -> gleicher Fingerabdruck
+    other = page.replace("Neuigkeit", "Ganz was anderes").replace("HTP Ergebnisse", "Neues")
+    assert w.fingerprint(w.section(doc, other)) == w.fingerprint(out)
+    # Anfang fehlt -> ganze Seite mit Hinweis (meldet sich dann)
+    gone = w.section(doc, page.replace("Handtastenparty\n", "HTP\n"))
+    assert gone.startswith(w.SECTION_MISSING) and "Neuigkeit" in gone
+
+
+def test_ignore_timestamps():
+    doc = {"ignore": ["\\b\\d{1,2}\\.\\d{1,2}\\.\\d{4},?\\s+\\d{1,2}:\\d{2}\\b"]}
+    a = w.section(doc, "Logs (Stand: 14.11.2026 14:56)\nRegeln\n")
+    b = w.section(doc, "Logs (Stand: 16.11.2026 13:52)\nRegeln\n")
+    assert a == b and "2026" not in a

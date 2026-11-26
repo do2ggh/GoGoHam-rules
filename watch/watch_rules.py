@@ -19,6 +19,16 @@ Arten („watch“):
   pdf_links  – nur die Liste der verlinkten PDF-Dateien einer Übersichtsseite
                (für Ausschreibungen, die jedes Jahr als neues PDF erscheinen)
 
+Ausschnitt („section“, ab 2026-11-26): Viele Seiten haben wechselnde Ränder (Nachrichten,
+Kleinanzeigen, Kommentare, Spendenaufrufe), die Fehlalarme auslösen. Mit
+  "section": {"from": "<Regex>", "until": [["<Regex>", <zurück>], …]}
+wird nur der Teil der ganzen Seite verglichen, der mit der ersten Zeile beginnt, die ganz auf
+„from“ passt, und vor der ersten Zeile danach endet, die auf eines der „until“-Muster passt
+(„zurück“ = so viele Zeilen davor zusätzlich weglassen, z. B. die Überschrift eines
+Beitrags-Anrisses). Findet sich der Anfang nicht mehr, wird die ganze Seite mit einem Hinweis
+verglichen – das meldet sich dann, damit jemand die Muster nachzieht.
+  "ignore": ["<Regex>", …]   – Treffer vor dem Vergleich entfernen (z. B. Zeitstempel)
+
 Lizenzseiten („kind“: „license“, mit „name“, ohne Contests): Übersichtsseiten von GNU und
 Creative Commons – meldet sich, wenn dort z. B. eine neue Version der GPL oder von CC BY
 erscheint. GoGoHam bleibt bei GPL-3.0-only und CC BY 4.0, bis über eine Umstellung
@@ -26,7 +36,7 @@ entschieden ist.
 
 Nur Python-Standardbibliothek; für PDFs wird pdftotext (poppler) gebraucht.
 
-© 2026 Franz, DO2GGH · gogoham@bluemailx.com · Lizenz: GPL-3.0
+© 2026 Franz, DO2GGH · do2ggh.de@gmail.com · Lizenz: GPL-3.0
 """
 
 from __future__ import annotations
@@ -86,10 +96,11 @@ _DROP = re.compile(r"<(script|style|noscript|svg|nav|header|footer|form)\b.*?</\
 _BLOCK = re.compile(r"<(br|p|div|li|tr|h[1-6]|table|ul|ol|section|article)\b[^>]*>", re.I)
 
 
-def html_text(raw: str) -> str:
-    """Lesbarer Text einer Webseite – ohne Skripte, Menüs, Kopf- und Fußzeile."""
+def html_text(raw: str, whole: bool = False) -> str:
+    """Lesbarer Text einer Webseite – ohne Skripte, Menüs, Kopf- und Fußzeile.
+    whole: nicht auf <main>/<article> eingrenzen (für „section“ – dort grenzt das Muster ein)."""
     raw = re.sub(r"<!--.*?-->", " ", raw, flags=re.S)
-    m = re.search(r"<(main|article)\b.*?</\1\s*>", raw, re.S | re.I)
+    m = None if whole else re.search(r"<(main|article)\b.*?</\1\s*>", raw, re.S | re.I)
     if m:
         raw = m.group(0)
     raw = _DROP.sub(" ", raw)
@@ -156,14 +167,37 @@ def fingerprint(text: str, doc: dict | None = None) -> str:
     return hashlib.sha256(counts_text(tokens(doc or {}, text)).encode("utf-8")).hexdigest()
 
 
+SECTION_MISSING = "[Wächter: Anfang des Ausschnitts nicht gefunden – Muster in documents.json prüfen]"
+
+
+def section(doc: dict, text: str) -> str:
+    """Nur den Ausschnitt „section“ behalten, Treffer von „ignore“ entfernen."""
+    for pat in doc.get("ignore", []):
+        text = re.sub(pat, " ", text)
+    sec = doc.get("section")
+    if not sec:
+        return tidy(text)
+    lines = tidy(text).splitlines()
+    start = next((i for i, ln in enumerate(lines) if re.fullmatch(sec["from"], ln)), None)
+    if start is None:
+        return tidy(SECTION_MISSING + "\n" + "\n".join(lines))
+    end = len(lines)
+    for pat, back in sec.get("until", []):
+        hit = next((i for i in range(start + 1, len(lines)) if re.match(pat, lines[i])), None)
+        if hit is not None:
+            end = min(end, max(start + 1, hit - back))
+    return tidy("\n".join(lines[start:end]))
+
+
 def current_text(doc: dict) -> str:
     data, ctype = fetch(doc["url"])
     kind = doc.get("watch", "text")
     if kind == "pdf_links":
         return tidy(pdf_links(data.decode("utf-8", "replace"), doc["url"]))
     if is_pdf(data, ctype):
-        return tidy(pdf_text(data))
-    return tidy(html_text(data.decode("utf-8", "replace")))
+        return section(doc, pdf_text(data))
+    whole = "section" in doc
+    return section(doc, html_text(data.decode("utf-8", "replace"), whole))
 
 
 # ------------------------------------------------------------------ Vergleich
