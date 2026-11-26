@@ -8,7 +8,7 @@
         "cqww-ssb",
         "cqww-cw"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "6cca46d8a6e7db0b0588da7c9c30961c38b27dbc7086acd95ebf2aa00ae40c8c"
     },
     {
@@ -19,8 +19,8 @@
         "wpx-ssb",
         "wpx-cw"
       ],
-      "checked": "2026-11-07",
-      "fingerprint": "f2840bc20870196a3aecca4fb432566371cf7e60543accfae2423e0156392f7b"
+      "checked": "2026-11-26",
+      "fingerprint": "1b54bc522ba9e0e95381bbecaa3baebd1ea5dd47b3db7cf51f54d9d329126120"
     },
     {
       "id": "ww-digi",
@@ -29,7 +29,7 @@
       "contests": [
         "ww-digi"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "9c7917931f9db4e4c7e2963e8731a0b8c22c9a90fd4f6b2cdabee34da73dfb8b"
     },
     {
@@ -40,7 +40,7 @@
         "cq160-cw",
         "cq160-ssb"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "1858abe4d0b863afbfda4a8fc5203af69117a07453480f7f5f1e8286ac9007ad"
     },
     {
@@ -51,7 +51,7 @@
         "cq160-cw",
         "cq160-ssb"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "e22ff75acf4893b9867076230e08a4ea97290d77b6001d7dab8b920eff4d6af2"
     },
     {
@@ -62,7 +62,7 @@
         "arrl-dx-cw",
         "arrl-dx-ssb"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "793242907d2c28000361c49a6e2b76cdd8a123df0a6af83018ad4b8c561b8a94"
     },
     {
@@ -72,7 +72,7 @@
       "contests": [
         "arrl-10"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "30d70dd83d1b8c74eb7837f8a443667dcb88876cafe33cbfc91d63c4753f702c"
     },
     {
@@ -82,8 +82,8 @@
       "contests": [
         "arrl-10"
       ],
-      "checked": "2026-11-08",
-      "fingerprint": "b82ebd11652ce9946c7258f2646d29d8d565a8ffaaf5bcbb3397495dcb7d2559"
+      "checked": "2026-11-26",
+      "fingerprint": "5985ed1a78ca9859cf1cc21e364cbfe4765dd830067b6ba7dace16772629398f"
     },
     {
       "id": "xe-mults",
@@ -92,7 +92,7 @@
       "contests": [
         "arrl-10"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "76a9699591bb5afd498a52d0a9a701ed2916b2c0a4894ef7e8b6fede67ae8389"
     },
     {
@@ -102,7 +102,7 @@
       "contests": [
         "iaru-hf"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "185be6feb8eee3f773c10a4fb29e291a9ef49e25577b3e047d9e53338337cdbc"
     },
     {
@@ -112,7 +112,7 @@
       "contests": [
         "euhfc"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "e5f7b41b863ca9b18df06665dcd330b47e9b2689461bbbea6ef2cef5a9f47d44"
     },
     {
@@ -122,7 +122,7 @@
       "contests": [
         "wag"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "e7a9fc9562ed222fc5e8fcb79ec09293c6d7f9d1962ece538c1c115b21dd03b0"
     },
     {
@@ -132,8 +132,8 @@
       "contests": [
         "darc-10m"
       ],
-      "checked": "2026-11-07",
-      "fingerprint": "32072c5e3321f2ebf3f09425f1f275a9bf1e804b4e13cce96ec517258644d3f0"
+      "checked": "2026-11-26",
+      "fingerprint": "159709fabb2def7a79080087ba1642bf329947a253d639bc7c592aafa2bfe80f"
     },
     {
       "id": "darc-xmas",
@@ -142,7 +142,7 @@
       "contests": [
         "darc-xmas"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "ffe64418557583752ed0b05f9c80796fcd010fb58145b5dcabb9efcebb589d8d"
     },
     {
@@ -152,7 +152,7 @@
       "contests": [
         "darc-easter"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "a5544e5560e862a36d287684b7a7ac8157bf6b64287cc6c7a39fb6bf15a0df7b"
     },
     {
@@ -163,7 +163,7 @@
         "darc-fd-cw",
         "darc-fd-ssb"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "50916cc4265ee1a20ffd8a64bf18f3aae87b8c19a8e2d5e1a67937ceb2c798dc"
     },
     {
@@ -173,7 +173,7 @@
       "contests": [
         "darc-ft4"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "852cdb53defdb9a4d202d5af059d75bf7f1065d6bbaa167ab99a57368813efb3"
     },
     {
@@ -183,7 +183,7 @@
       "contests": [
         "darc-cwa"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "a80440ed9f9efa6e636d52e12d9bb150676c288b7847941d315c0f0748587553"
     },
     {
@@ -193,7 +193,7 @@
       "contests": [
         "darc-ac"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "d816866ae160a8bf6f826370bfdab460b2c3f9f374619b484d1de72fbaf639ae"
     },
     {
@@ -205,7 +205,7 @@
         "wae-ssb",
         "wae-rtty"
       ],
-      "checked": "2026-11-10",
+      "checked": "2026-11-26",
       "fingerprint": "69ab1d7417d26af2abca5102aac047538f067e548fd0f05f6431cec6f7932b3b"
     },
     {
@@ -215,7 +215,7 @@
       "contests": [
         "rdxc"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "3dcd827de720fb2949a7be59162bc4cc6f95f5ed7eb801439c9ad2e2d3b88751"
     },
     {
@@ -225,7 +225,7 @@
       "contests": [
         "iota"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "0c90c382c5a7d3fd5df46ec1f3815d546630d193f84396bbe2935beb580ef0cb"
     },
     {
@@ -236,7 +236,7 @@
         "aa-cw",
         "aa-ssb"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "df51b98ad01b7b511054be94da47ebcdbe384ff6d1a931a756a89dfe36a8fb19"
     },
     {
@@ -246,7 +246,7 @@
       "contests": [
         "hadx"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "ea93e13eacaadf8a37837866d218c267d0b06bffd2f3c25c8df90e791fc7cfb1"
     },
     {
@@ -257,7 +257,7 @@
         "uba-cw",
         "uba-ssb"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "d40c3a888983f35df011edd579c38ae0b0a780dedbd65a64d56ea2bb8f13d02e"
     },
     {
@@ -267,7 +267,7 @@
       "contests": [
         "pacc"
       ],
-      "checked": "2026-11-08",
+      "checked": "2026-11-26",
       "fingerprint": "dc681471a248ba614866cbc597732361de5af75184fbd1b9cdbacc4558d1eda0"
     },
     {
@@ -277,7 +277,7 @@
       "contests": [
         "spdx"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "f7e490b79efefb258bdb59165b46d7d68e8ca993c45e85ba6783889197f66d71"
     },
     {
@@ -288,7 +288,7 @@
         "iaru-vhf",
         "iaru-uhf"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "a80a0b6c126176fa1af4466e539de437f1f59abec0557cac18177f1471909f35"
     },
     {
@@ -298,7 +298,7 @@
       "contests": [
         "darc-vhf"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "3bf61bdd0fc65143d980a1b28645a2b088e06115d5511023b26839a27bf85ca6"
     },
     {
@@ -308,7 +308,7 @@
       "contests": [
         "darc-vhf"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "ff19b8f44646c797d168effb459ecc8ab4df7ff81de3f27ce05c88f41d0a8f38"
     },
     {
@@ -318,7 +318,7 @@
       "contests": [
         "darc-vhf"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "137aa824420cbe4fd13bcc115e736e55d702be81b6deb129676da43f05aa6c94"
     },
     {
@@ -328,7 +328,7 @@
       "contests": [
         "darc-ukw-spring"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "be4a0b6af20cf7065a966f3bc3b5e588e00fb68e25af3f2076c407322ed7028d"
     },
     {
@@ -338,7 +338,7 @@
       "contests": [
         "darc-microwave"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "6468df51eaa1cfd9476f8942a116b42c0246afbc2360f15edb54eebdba191d08"
     },
     {
@@ -348,7 +348,7 @@
       "contests": [
         "marconi-vhf"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "26e00642a2c92a9576291e4cf5223f8190b3d089798ec022c07bae197a080137"
     },
     {
@@ -358,7 +358,7 @@
       "contests": [
         "darc-ukw-fd-winter"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "7522e812e4bb6a1fce45cece67d1a9a2978fd1ae7df8044fec7cfcc2127ebcab"
     },
     {
@@ -368,7 +368,7 @@
       "contests": [
         "darc-ukw-fd-summer"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "1ab55b1176f421ab170a7cc443ebb537b3e26aaf94557ccd37077f682e83f0fc"
     },
     {
@@ -378,7 +378,7 @@
       "contests": [
         "lzdx"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "982db558a5db17b997ce709a5a157b0e5d032f6ed1282475248987b91d882772"
     },
     {
@@ -388,7 +388,7 @@
       "contests": [
         "9adx"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-11-26",
       "fingerprint": "fe5e8e7c411705f29a04fee01b9d64d0f174bc65db180eeb5ea98db04e3bfd6e"
     },
     {
@@ -398,8 +398,8 @@
       "contests": [
         "agcw-hny"
       ],
-      "checked": "2026-11-07",
-      "fingerprint": "14c5f95910cedcfa5e499a83cc6528fa13ec3b3436a4cd0c7952a9b0d65e57d8"
+      "checked": "2026-11-26",
+      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
     },
     {
       "id": "yodx",
@@ -408,7 +408,7 @@
       "contests": [
         "yodx"
       ],
-      "checked": "2026-11-08",
+      "checked": "2026-11-26",
       "fingerprint": "c28e5468f905d63b04672b344962a0a1b8f3cec419f88d731c7b7f018fbe7f8e"
     },
     {
@@ -418,8 +418,8 @@
       "contests": [
         "ea-majestad-cw"
       ],
-      "checked": "2026-11-08",
-      "fingerprint": "e0da4ec206ce579a850e5444f55fa99db7706b3c7005bcc808d93d4dc09c91b5"
+      "checked": "2026-11-26",
+      "fingerprint": "1b8ecb9e19e21838fca3f44f0be2bc52bb5cd57a908e036e79e4ff337deb840c"
     },
     {
       "id": "ea-majestad-ssb",
@@ -428,8 +428,8 @@
       "contests": [
         "ea-majestad-ssb"
       ],
-      "checked": "2026-11-08",
-      "fingerprint": "e850a2a3c31f7ff5e8bb40caf9ce75ee0110e616e7a1824faa8754a6c6128303"
+      "checked": "2026-11-26",
+      "fingerprint": "d651ede1aa571c683350dcc8962129c94cd2a944478372e6b910357a0f3f3c16"
     },
     {
       "id": "gnu-licenses",
@@ -438,8 +438,8 @@
       "url": "https://www.gnu.org/licenses/licenses.html",
       "watch": "text",
       "contests": [],
-      "checked": "2026-11-08",
-      "fingerprint": "279ffcd5aaceb5dea4dde6c988f390bcd274429195c46239b44fbfd7551a9f4b"
+      "checked": "2026-11-26",
+      "fingerprint": "062b0861db241b1f1bd2378970e0da88a4e9a21f8bed68e823234c44c6990e0d"
     },
     {
       "id": "cc-licenses",
@@ -448,8 +448,8 @@
       "url": "https://creativecommons.org/licenses/list.en",
       "watch": "text",
       "contests": [],
-      "checked": "2026-11-08",
-      "fingerprint": "461ba25192965f73240b3f659c2459144e798947762fbb7b2e8bf557474ccda9"
+      "checked": "2026-11-26",
+      "fingerprint": "8cd6839564fd3c289d8a84b7eeeee07e9e6311f6835bb1a707d20dfbe85c2fa8"
     },
     {
       "id": "cqww-rtty",
@@ -458,7 +458,7 @@
       "contests": [
         "cqww-rtty"
       ],
-      "checked": "2026-11-10",
+      "checked": "2026-11-26",
       "fingerprint": "8d139c4daddb27bebd54634287e6aacbb604686c2d7b3c07c555e5c07ec50edd"
     },
     {
@@ -468,8 +468,8 @@
       "contests": [
         "wpx-rtty"
       ],
-      "checked": "2026-11-10",
-      "fingerprint": "cc097ea2fce55b6a6f16e0a0ec32337ba28bf8719aa86ddb9f271f36a1afe4b7"
+      "checked": "2026-11-26",
+      "fingerprint": "f4f83b7fed50c5e3ea56fcf83003968a17f188fa763759cbd8b2166b2add985f"
     },
     {
       "id": "arrl-rtty",
@@ -478,7 +478,7 @@
       "contests": [
         "arrl-rtty"
       ],
-      "checked": "2026-11-10",
+      "checked": "2026-11-26",
       "fingerprint": "3a45924df0b073aede526d3d11ab6a93d98358e3e29331cfb59aa5c503c2cc3a"
     },
     {
@@ -488,7 +488,7 @@
       "contests": [
         "arrl-rtty"
       ],
-      "checked": "2026-11-10",
+      "checked": "2026-11-26",
       "fingerprint": "3b3b3018eb903433a1d7c836ce1deb2d0f79191207ea386e7b573f3cac096468"
     },
     {
@@ -498,8 +498,8 @@
       "contests": [
         "agcw-qrp"
       ],
-      "checked": "2026-11-14",
-      "fingerprint": "fbf1de79429e8a3e0216233da53554d85d582ba5db7b796977f60a9fce05550e"
+      "checked": "2026-11-26",
+      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
     },
     {
       "id": "agcw-qrp-party",
@@ -508,8 +508,8 @@
       "contests": [
         "agcw-qrp-party"
       ],
-      "checked": "2026-11-14",
-      "fingerprint": "fbf1de79429e8a3e0216233da53554d85d582ba5db7b796977f60a9fce05550e"
+      "checked": "2026-11-26",
+      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
     },
     {
       "id": "franken",
@@ -525,7 +525,7 @@
         "franken-k",
         "franken-l"
       ],
-      "checked": "2026-11-14",
+      "checked": "2026-11-26",
       "fingerprint": "6fb2a1033ac14cad5346e287eea99b883f2344590d0f77e1c8bf1116ba548fea"
     },
     {
@@ -542,7 +542,7 @@
         "franken-k",
         "franken-l"
       ],
-      "checked": "2026-11-14",
+      "checked": "2026-11-26",
       "fingerprint": "dfee3a52dc898d21ba44fb2c199ac5a7cbd4c51e0def6bdae8c98ee26133c681"
     },
     {
@@ -555,7 +555,7 @@
         "bbt-summer-1",
         "bbt-summer-2"
       ],
-      "checked": "2026-11-14",
+      "checked": "2026-11-26",
       "fingerprint": "6b5e26c5d31b2c06dfcaa3cdcb887ab6518876e64b5026214320504529787ca0"
     },
     {
@@ -568,7 +568,7 @@
         "bbt-summer-1",
         "bbt-summer-2"
       ],
-      "checked": "2026-11-14",
+      "checked": "2026-11-26",
       "fingerprint": "a82b87292b26e04202cf826166b070fccbca6e20a8f9dab6c228f95ca26810e3"
     },
     {
@@ -581,7 +581,7 @@
         "bbt-summer-1",
         "bbt-summer-2"
       ],
-      "checked": "2026-11-14",
+      "checked": "2026-11-26",
       "fingerprint": "e926a1b63da787af2923847b12d274a9e9c726d3cfeaa2042d2dbd4558b56b46"
     },
     {
@@ -591,7 +591,7 @@
       "contests": [
         "hsc"
       ],
-      "checked": "2026-11-14",
+      "checked": "2026-11-26",
       "fingerprint": "b5708713843e0ace1b2a391982ef7f10e9d6e5beed331c3872b750ed3d43b127"
     },
     {
@@ -602,8 +602,8 @@
         "schwaben-kw",
         "schwaben-ukw"
       ],
-      "checked": "2026-11-14",
-      "fingerprint": "ae7b62fad6efe6cddc6731eb917682e86e03db40cf8d17539ddb769a2884acbf"
+      "checked": "2026-11-26",
+      "fingerprint": "ba31c5da1c9675573b34b344ea068964c7fb315e32383c5ccd67c7341d1599f4"
     },
     {
       "id": "schwaben-musterlog",
@@ -613,7 +613,7 @@
         "schwaben-kw",
         "schwaben-ukw"
       ],
-      "checked": "2026-11-14",
+      "checked": "2026-11-26",
       "fingerprint": "a3c93b2d28350d860fad97901e7afde90a69de8121b2dafa3d325a4db138c416"
     },
     {
@@ -623,7 +623,7 @@
       "contests": [
         "arrl-160"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "6c09c013af2b3727899c608d52764611232d5c96af53e83c3bdda7ae8da39406"
     },
     {
@@ -633,7 +633,7 @@
       "contests": [
         "stew-perry"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "69d767ecbee2b06c427459c25c5f2185aec8d7f9fcee76633978fea2f7b400ba"
     },
     {
@@ -644,7 +644,7 @@
         "jidx-cw",
         "jidx-ph"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "52c54a3c175eab0f403e948fa735ab16c7c3c98f5dbd9b08caca691902de1bac"
     },
     {
@@ -655,7 +655,7 @@
         "sac-cw",
         "sac-ssb"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "182584258c18592e399317d7f9bc88ba27e0a32f8316b1f794d1f456ab618ec3"
     },
     {
@@ -665,7 +665,7 @@
       "contests": [
         "canada-day"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "ae1c45cd5fb9d94e4d29707d03c52e47778e61edce448ad22d8f738dca9661c6"
     },
     {
@@ -677,7 +677,7 @@
         "naqp-ssb",
         "naqp-rtty"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "674336a43d35a948e9c99cce28d2948b36e1816098928f29e05eca74af4323a3"
     },
     {
@@ -687,7 +687,7 @@
       "contests": [
         "alpe-adria-vhf"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "83733c704b6956000fede7ebab057614e143e3f40aa1c43e59a5651808db665b"
     },
     {
@@ -697,7 +697,7 @@
       "contests": [
         "arrl-digi"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "bd69961c58792dc7fa2fccc8bd5b0147c82986e4bf6dc8abe03f750029985f36"
     },
     {
@@ -707,7 +707,7 @@
       "contests": [
         "bartg-rtty"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "63ad273453e48088399692c2f3753268d06d7b554309bfcb3e102fa9af991fd8"
     },
     {
@@ -718,7 +718,7 @@
         "dig-ssb",
         "dig-cw"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "a1f4676b1f5b352b5506384feb183ebfdf2441b1a48a3cfaf0d757a5fe30eea3"
     },
     {
@@ -728,8 +728,8 @@
       "contests": [
         "dtc"
       ],
-      "checked": "2026-11-16",
-      "fingerprint": "fbf1de79429e8a3e0216233da53554d85d582ba5db7b796977f60a9fce05550e"
+      "checked": "2026-11-26",
+      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
     },
     {
       "id": "aoec-160",
@@ -738,7 +738,7 @@
       "contests": [
         "aoec-160"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "6259219caa68215bb434eff9bbc57da9868dac48fd4a46f59ee200254a0f8a6c"
     },
     {
@@ -749,7 +749,7 @@
         "arrl-ss-cw",
         "arrl-ss-ssb"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "b54a8b3df0630fcd0facff31329a5fe8ac6a90eb2f035e54bb10980b7983dc62"
     },
     {
@@ -760,7 +760,7 @@
         "arrl-vhf-jun",
         "arrl-vhf-sep"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "564c8ce7f876b52bb395e7c3ecc937b318465d46b787a9724a98d0fe0377b5cc"
     },
     {
@@ -771,8 +771,8 @@
         "cqww-vhf",
         "cqww-vhf-digi"
       ],
-      "checked": "2026-11-16",
-      "fingerprint": "7d4f58099b15e13c5973222444fc6751d86c58ae080d44d1c805bf2dbc389f55"
+      "checked": "2026-11-26",
+      "fingerprint": "e84af8e07a92ad932a2cc51f64669f7bebbbb0d002a1387b9b63c49d919d0516"
     },
     {
       "id": "af-all-mode",
@@ -781,7 +781,7 @@
       "contests": [
         "af-all-mode"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "4e5f9b2464fb6a06f3178ec6ab4acb4ec8f63af396e1c3597cb4ebe54b79f4aa"
     },
     {
@@ -791,7 +791,7 @@
       "contests": [
         "baltic"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "ff1bd6f9182a50de25f6bab390e4b57d77d06bc7338e37d47aa1b7a94d406674"
     },
     {
@@ -801,7 +801,7 @@
       "contests": [
         "sartg-rtty"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "23f9951a58862370af03d67b2a4ad7d26fa05f3fcc12bd25d665c362b024474e"
     },
     {
@@ -811,7 +811,7 @@
       "contests": [
         "sartg-ny-rtty"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "4b64e91f06c420944f5f47d46de2c678a8cb281f4339f64e74013d6a2a7bce57"
     },
     {
@@ -821,7 +821,7 @@
       "contests": [
         "makrothen"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "eea2a1f64b000296b37ef944b017c62ac0a42993541b3336ecb4350015f0d891"
     },
     {
@@ -832,7 +832,7 @@
         "iaru-50",
         "iaru-70"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "f884db971fdef7c5da0dcc4f24a2a178827b0d1c3e1e337576321d58abce7107"
     },
     {
@@ -842,7 +842,7 @@
       "contests": [
         "alpe-adria-uhf"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-26",
       "fingerprint": "39c97a391fbd5a9fcd7b1bb20cb74e5b9f4c45365cc22c50def13fa723b6c499"
     },
     {
@@ -852,8 +852,8 @@
       "contests": [
         "ea-rtty"
       ],
-      "checked": "2026-11-17",
-      "fingerprint": "76416ae6b00e21287ba889d6b682699b0d742a0cbe34d9bb31d42714db482a7e"
+      "checked": "2026-11-26",
+      "fingerprint": "accc340d8f5f6ce34377c330976f980d89473f2ec3453d616cd7375a9c61c74a"
     },
     {
       "id": "ure-eapsk63",
@@ -862,8 +862,8 @@
       "contests": [
         "ea-psk63"
       ],
-      "checked": "2026-11-17",
-      "fingerprint": "f00092b39d730b580781f1eb1096d4466dec7c4f9b107cb7357da773ce26b1bb"
+      "checked": "2026-11-26",
+      "fingerprint": "e17ae4bb2f3a05a85c15fbd58622230b2c1ae3aded6bf2a97708834b1879e4f5"
     },
     {
       "id": "jarl-ww-rtty",
@@ -872,8 +872,8 @@
       "contests": [
         "jarl-ww-rtty"
       ],
-      "checked": "2026-11-17",
-      "fingerprint": "585a21334ffaafaef2d73386892facfe69dde1d6213f64f792212d78ca37625d"
+      "checked": "2026-11-26",
+      "fingerprint": "631536f28379f9dec61a7c17eede46e2eb1620cb5387bdc641ad54d125d33a73"
     },
     {
       "id": "volta-rtty",
@@ -882,7 +882,7 @@
       "contests": [
         "volta-rtty"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "d5f6cfd2ebf43e4f109638455e01ea8dab11340c03994435e469376b32c82155"
     },
     {
@@ -892,7 +892,7 @@
       "contests": [
         "neqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "e6b4f33ef9879122ab4ece83d73d0e029595de8dc56cbaa103650e1a692a75ac"
     },
     {
@@ -902,7 +902,7 @@
       "contests": [
         "neqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "c1b4d9fe555f02da1bae2056c13be66e26a854bd1b4c330fd06686c9efce951c"
     },
     {
@@ -912,7 +912,7 @@
       "contests": [
         "7qp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "5743b9c1923969593bc123e198f8f0bc4cacb7d8c44b4137db3fc069cc469daa"
     },
     {
@@ -922,7 +922,7 @@
       "contests": [
         "7qp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "c873aa12fb08a8220d31daa718d70f0ffc73c96ce6276d4f0fab0ec225c9b241"
     },
     {
@@ -932,7 +932,7 @@
       "contests": [
         "ohqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "d11a50033526fec7cce2827187f4db1fcd46a0c7825c110c397a9742119ca4c2"
     },
     {
@@ -942,7 +942,7 @@
       "contests": [
         "ohqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "79a135e0245ecf11361735091f8161c9ec2186d08eeb19c4789f78dfbdae18e1"
     },
     {
@@ -952,7 +952,7 @@
       "contests": [
         "miqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "986f8695cd860ae7080698b502be6a0d1f6bfe2aa3b1acf56983cfe5f37895f7"
     },
     {
@@ -962,7 +962,7 @@
       "contests": [
         "miqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "3ad5118c66b6d31b3d3d7c870c52a670795faa95d05a8213dcf3ab58ad366060"
     },
     {
@@ -972,7 +972,7 @@
       "contests": [
         "inqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "04cca01bcfd56db91b9242fc11c7b206d1474e5fa9537b4adfcd46d812b273ae"
     },
     {
@@ -982,7 +982,7 @@
       "contests": [
         "inqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "b1abb57dfd8a12f7ddad9b690c01c63e70da98b30ff7eef5ece92fa123663409"
     },
     {
@@ -992,7 +992,7 @@
       "contests": [
         "txqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "30aefc59a8e472ef5739bec3176dcf361198f374b1a0a5e0036a8d6b11d3d340"
     },
     {
@@ -1002,7 +1002,7 @@
       "contests": [
         "txqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "6b16d52872918bbc191e7e4132e8d959874cd7ce91245e937170b48731687450"
     },
     {
@@ -1012,7 +1012,7 @@
       "contests": [
         "nyqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "00e05ff000787920fea44c792ae3ad1167fa601b30717856c4fc59a0c75d1ae6"
     },
     {
@@ -1023,7 +1023,7 @@
         "rsgb-160-feb",
         "rsgb-160-nov"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "0531d589ab043c7b1f792e6d0c9f8fda66ec4e295f94e2d2cdb283e2aec62001"
     },
     {
@@ -1034,7 +1034,7 @@
         "rsgb-160-feb",
         "rsgb-160-nov"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "bed19f5b069582f10d6de9d54e36705b1cd6e93a993f7ace94a3e8be9931c9b5"
     },
     {
@@ -1045,7 +1045,7 @@
         "ocdx-ssb",
         "ocdx-cw"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "c138c95024566c00ad5205ca5a22f65cfe6a8b572de79f84da4423668f4204a8"
     },
     {
@@ -1055,7 +1055,7 @@
       "contests": [
         "ukei-cw"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "56104dd7240fcc831da3ad9a5e22fc77cbc62b5ab68766ebab17a01010c96a11"
     },
     {
@@ -1065,7 +1065,7 @@
       "contests": [
         "pskfest"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "2130432b275d961fc4b02996ec9deb3337f88fe5dd215c4dca1eef25f5687219"
     },
     {
@@ -1075,7 +1075,7 @@
       "contests": [
         "ncqp"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "12bf6744df37cb5dbeb93acfb8631046433d1087ba1fe7fa08ce772c721e3c10"
     },
     {
@@ -1085,7 +1085,7 @@
       "contests": [
         "wa-salmon-run"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "680e31c2fdcb7ba35a8676e83eafd4cce779cc58aa0291161d534596501a2579"
     },
     {
@@ -1095,7 +1095,7 @@
       "contests": [
         "wa-salmon-run"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "82d5456e1ff3661b8f5cf882608d05db94d5d3187e53701e0933c819fa096409"
     },
     {
@@ -1105,7 +1105,7 @@
       "contests": [
         "undx"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "ab9c6464f3dc72d0c91a1e86439e02d2bc2b88a72833bda99ed38c53ef10d902"
     },
     {
@@ -1115,7 +1115,7 @@
       "contests": [
         "undx"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "0cdab0d7082a52b63d3b744de77574f0c7635e3b5f203f3818def20fa894f2af"
     },
     {
@@ -1130,7 +1130,7 @@
         "podxs-tp-nov",
         "podxs-tp-dec"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "0f9bf797166247f7bc897e215a88ef0615185d20b8c494a7db0d1f2261e84916"
     },
     {
@@ -1140,7 +1140,7 @@
       "contests": [
         "podxs-stpat"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "71119eb6d21af8b47030f5212cfbd29499fa7bcc417847099fd96c1e3f71b795"
     },
     {
@@ -1150,7 +1150,7 @@
       "contests": [
         "podxs-nmj"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "115291bfd1768a0316d4aa2ec7e1ef1a2419fcb182620a1b8fec5e577931283b"
     },
     {
@@ -1160,7 +1160,7 @@
       "contests": [
         "podxs-pumpkin"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "0d7f3a0b9b63b9bf75944b3f0d73a9466d72d1233c3a49f88aa8ae0537ef984e"
     },
     {
@@ -1171,7 +1171,7 @@
         "podxs-tp-nov",
         "podxs-tp-dec"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "a94fe82a6ffb98e1438a62dd0b24b8f85a834f59d396408557e3332ad4b76b31"
     },
     {
@@ -1182,7 +1182,7 @@
         "vfdb-dlpx-cw",
         "vfdb-dlpx-ssb"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-11-26",
       "fingerprint": "c23b6ff30fd160cd59a49110342a704f2c87e922cbbb1125a450f354efe13dbd"
     },
     {
@@ -1193,8 +1193,8 @@
         "agcw-htp-80",
         "agcw-htp-40"
       ],
-      "checked": "2026-11-17",
-      "fingerprint": "fbf1de79429e8a3e0216233da53554d85d582ba5db7b796977f60a9fce05550e"
+      "checked": "2026-11-26",
+      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
     },
     {
       "id": "agcw-sta",
@@ -1203,8 +1203,8 @@
       "contests": [
         "agcw-sta"
       ],
-      "checked": "2026-11-17",
-      "fingerprint": "fbf1de79429e8a3e0216233da53554d85d582ba5db7b796977f60a9fce05550e"
+      "checked": "2026-11-26",
+      "fingerprint": "89453a83e0c2b19f9595422af807c3a3f3bfde16dfadaafdcbce752e42dd0216"
     }
   ]
 }
