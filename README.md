@@ -123,7 +123,7 @@ ideally with a link to the official rules.*
 
 ## Lizenz / license
 
-© 2026 Franz, DO2GGH · gogoham@bluemailx.com
+© 2026 Franz, DO2GGH · do2ggh.de@gmail.com
 
 Diese Regel-Dateien stehen unter der **Creative Commons Namensnennung 4.0 International
 (CC BY 4.0)** – siehe [`LICENSE`](LICENSE). Jede Nutzung ist erlaubt, auch in anderen
